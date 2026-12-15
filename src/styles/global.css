@@ -88,3 +88,6 @@
 .form-success .text-link:hover{color:var(--bg)}
 .immersive-controls .motion-toggle{border-radius:999px;padding:10px 18px}
 @media(max-width:540px){.button,.button.light,.text-link{min-height:46px;padding:12px 22px}.header-contact{min-height:38px;padding:9px 16px;font-size:10px}.film-hero .hero-bottom .text-link{padding:12px 22px}}
+.article-cover{overflow:hidden}.page-hero>.media>img,.page-hero>.media>video,.content-section>.media>img,.content-section>.media>video{transform-origin:center}
+.article-cover>img{transform-origin:center}
+@media(prefers-reduced-motion:reduce){.page-hero .media img,.page-hero .media video,.content-section .media img,.content-section .media video,.article-cover img{transform:none!important}}

@@ -33,7 +33,29 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
       <div class="footer-links"><a href={route('services')}>Services</a><a href={route('tech')}>Tech</a><a href={route('mimicverse')}>Mimicverse</a><a href={route('about')}>About</a><a href={route('blog')}>Journal</a><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a></div>
       <div class="footer-bottom"><span>© 2026 Mimic Immersive by <a href="https://www.mimicproductions.com/" target="_blank" rel="noopener noreferrer">Mimic Productions</a></span><div><a href={route('imprint')}>Imprint</a><a href={route('privacy-policy')}>Privacy Policy</a><a href="https://www.instagram.com/mimic_immersive/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/mimicimmersive/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><a href="#main">Back to top</a></div>
     </footer>
+    {page?.slug && page?.videos?.length > 0 && <div class="immersive-controls"><button class="motion-toggle" data-motion-toggle aria-pressed="false">Pause motion</button></div>}
     <script>
+      import { gsap } from 'gsap';
+      import { ScrollTrigger } from 'gsap/ScrollTrigger';
+      gsap.registerPlugin(ScrollTrigger);
+      if (!document.body.classList.contains('immersive-home')) {
+        const motion=gsap.matchMedia();
+        motion.add('(prefers-reduced-motion: no-preference)',()=>{
+          document.querySelectorAll<HTMLElement>('.page-hero > .media,.article-cover').forEach(frame=>{
+            const targets=frame.querySelectorAll('img,video');
+            gsap.fromTo(targets,{scale:1.12,yPercent:-3},{scale:1.04,yPercent:3,ease:'none',scrollTrigger:{trigger:frame,start:'top bottom',end:'bottom top',scrub:.7}});
+          });
+          document.querySelectorAll<HTMLElement>('.content-section > .media').forEach(frame=>{
+            gsap.fromTo(frame,{clipPath:'inset(5% 3% 5% 3%)'},{clipPath:'inset(0% 0% 0% 0%)',ease:'none',scrollTrigger:{trigger:frame,start:'top 95%',end:'top 25%',scrub:.6}});
+            gsap.fromTo(frame.querySelectorAll('img,video'),{scale:1.1},{scale:1,ease:'none',scrollTrigger:{trigger:frame,start:'top bottom',end:'bottom top',scrub:.7}});
+          });
+          document.querySelectorAll<HTMLElement>('.content-section-copy,.post-card').forEach(card=>{
+            gsap.fromTo(card,{y:24},{y:0,duration:.8,ease:'power2.out',scrollTrigger:{trigger:card,start:'top 95%',once:true}});
+          });
+          document.fonts.ready.then(()=>ScrollTrigger.refresh());
+        });
+        window.addEventListener('pagehide',()=>motion.revert(),{once:true});
+      }
       const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
       function closeMenu() { toggle?.setAttribute('aria-expanded','false'); document.body.classList.remove('nav-open'); }
       toggle?.addEventListener('click', () => { const open = toggle.getAttribute('aria-expanded') !== 'true'; toggle.setAttribute('aria-expanded', String(open)); toggle.setAttribute('aria-label',open ? 'Close navigation' : 'Open navigation'); document.body.classList.toggle('nav-open',open); });
