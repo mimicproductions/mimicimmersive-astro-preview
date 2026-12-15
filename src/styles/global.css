@@ -60,3 +60,5 @@
 .studio-archive,.studio-notes,.contact-section,.site-footer{position:relative;z-index:2;background:var(--bg)}
 @media(max-width:540px){.immersive-home .film-hero{min-height:650px}.film-card,.film-card.film-wide{height:100svh;min-height:560px}.film-card .media,.film-card.film-wide .media{height:100%;min-height:0;max-height:none}.film-caption{bottom:28px}.film-caption h2{font-size:30px;max-width:75%}.film-caption>span{font-size:10px}.film-hero .hero-copy{bottom:30px}.film-hero .hero-copy h1{font-size:27px}.exhibition-story{padding-top:30px}}
 @media(prefers-reduced-motion:reduce){.film-card,.film-card.film-wide{position:relative;height:80svh}.film-card .media{will-change:auto}.film-caption{will-change:auto}.studio-intro>p{opacity:1}.film-hero .media{transform:none}}
+.immersive-controls{position:fixed;bottom:22px;right:var(--pad);z-index:60}.immersive-controls .motion-toggle{display:block;position:static;margin:0;padding:10px 14px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:11px;line-height:1.4}.nav-open .immersive-controls{visibility:hidden}
+@media(prefers-reduced-motion:reduce){.immersive-controls{display:none}}

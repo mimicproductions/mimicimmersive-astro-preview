@@ -57,7 +57,7 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
       document.querySelector<HTMLButtonElement>('[data-motion-toggle]')?.addEventListener('click', e => {
         const button=e.currentTarget as HTMLButtonElement, paused = document.body.dataset.motion !== 'paused';
         document.body.dataset.motion = paused ? 'paused' : '';
-        videos.forEach(v => { if (paused) v.pause(); else if (v.getBoundingClientRect().top < innerHeight && v.getBoundingClientRect().bottom > 0) { if(!v.src && v.dataset.src) v.src=v.dataset.src; v.play().catch(()=>{}); } });
+        videos.forEach(v => { if (paused) v.pause(); else if ((!v.closest('[data-scene]') || v.closest<HTMLElement>('[data-scene]')?.dataset.active === 'true') && v.getBoundingClientRect().top < innerHeight && v.getBoundingClientRect().bottom > 0) { if(!v.src && v.dataset.src) v.src=v.dataset.src; v.play().catch(()=>{}); } });
         button.textContent = paused ? 'Play motion' : 'Pause motion'; button.setAttribute('aria-pressed',String(paused));
       });
       document.addEventListener('visibilitychange', () => { if (document.hidden) videos.forEach(v=>v.pause()); });
