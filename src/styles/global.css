@@ -62,3 +62,29 @@
 @media(prefers-reduced-motion:reduce){.film-card,.film-card.film-wide{position:relative;height:80svh}.film-card .media{will-change:auto}.film-caption{will-change:auto}.studio-intro>p{opacity:1}.film-hero .media{transform:none}}
 .immersive-controls{position:fixed;bottom:22px;right:var(--pad);z-index:60}.immersive-controls .motion-toggle{display:block;position:static;margin:0;padding:10px 14px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:11px;line-height:1.4}.nav-open .immersive-controls{visibility:hidden}
 @media(prefers-reduced-motion:reduce){.immersive-controls{display:none}}
+/* Quiet, tactile controls that sit within the films and photography. */
+.button,.button.light,.text-link,.header-contact{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:48px;padding:13px 26px;gap:0;
+  border:1px solid rgba(242,242,233,.38);border-radius:999px;
+  background:rgba(242,242,233,.035);color:var(--ink);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  font-size:12px;font-weight:400;line-height:1.4;letter-spacing:.015em;
+  text-decoration:none;transition:color .3s ease,border-color .3s ease,background .3s ease;
+}
+.button:before,.text-link:before,.header-contact:before{
+  content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;
+  background:var(--ink);transform:translateY(105%);transition:transform .35s cubic-bezier(.22,.61,.36,1);
+}
+.button:hover,.button.light:hover,.text-link:hover,.header-contact:hover{
+  background:rgba(242,242,233,.035);color:var(--bg);border-color:var(--ink);text-decoration:none;
+}
+.button:hover:before,.text-link:hover:before,.header-contact:hover:before{transform:translateY(0)}
+.button:disabled:before{display:none}.button:disabled:hover{color:var(--ink);border-color:rgba(242,242,233,.38)}
+.film-hero .hero-bottom .text-link{border:1px solid rgba(242,242,233,.55);padding:13px 26px;text-decoration:none}
+.content-section-copy .text-link{margin-top:20px}.header-contact{min-height:42px;padding:11px 22px;font-size:12px}
+.form-success .text-link{border:1px solid rgba(242,242,233,.38);padding:13px 26px}
+.form-success .text-link:hover{color:var(--bg)}
+.immersive-controls .motion-toggle{border-radius:999px;padding:10px 18px}
+@media(max-width:540px){.button,.button.light,.text-link{min-height:46px;padding:12px 22px}.header-contact{min-height:38px;padding:9px 16px;font-size:10px}.film-hero .hero-bottom .text-link{padding:12px 22px}}
