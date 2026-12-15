@@ -1,12 +1,16 @@
 ---
 import schemas from '../data/forms.json';
+import Media from './Media.astro';
+import {pageFor} from '../data/site';
 import { toForm } from '../wix/forms/forms-core';
-const { about = false } = Astro.props;
+const { about = false, cinematic = false } = Astro.props;
+const mediaPage=pageFor('');
 const raw=schemas.find(f=>f.name.includes(about?'About':'Home'))!;
 const form=toForm(raw, (s: any)=> typeof s === 'string' ? s : '');
 ---
-<section id="contact" class="contact-section section-pad">
-  <div class="contact-copy"><h2>Start a project.</h2><p>Reach out to explore how Mimic Immersive can bring your story to life through interactive installations, real time visuals, and unforgettable audience moments.</p><a class="contact-email" href="mailto:info@mimicimmersive.com">info@mimicimmersive.com </a></div>
+<section id="contact" class:list={['contact-section','section-pad',{'contact-cinematic':cinematic}]}>
+  {cinematic&&<div class="contact-cinematic-film"><Media image={mediaPage.images[2]} video={mediaPage.videos[1]} alt="Immersive light environment from Mimic Immersive’s existing media" /></div>}
+  <div class="contact-copy"><h2>{cinematic?'Let’s build the next immersive experience.':'Start a project.'}</h2><p>Reach out to explore how Mimic Immersive can bring your story to life through interactive installations, real time visuals, and unforgettable audience moments.</p><a class="contact-email" href="mailto:info@mimicimmersive.com">info@mimicimmersive.com </a></div>
   <div class="enquiry" data-form-id={form.id}>
     <form class="enquiry-form" aria-label={form.name} novalidate>
       <div class="fields">{form.fields.filter(f=>!f.hidden).map((field,index)=><div class:list={['field',{'half':index<2}]}><label for={`enquiry-${field.target}`}>{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>{field.control==='textarea'?<textarea rows="4" id={`enquiry-${field.target}`} name={field.target} required={field.required} aria-describedby={`err-${field.target}`} />:<input id={`enquiry-${field.target}`} name={field.target} type={field.control==='email'?'email':'text'} required={field.required} readonly={field.readOnly} placeholder={field.placeholder} aria-describedby={`err-${field.target}`} />}<p class="field-error" id={`err-${field.target}`} hidden aria-live="polite"></p></div>)}</div>
