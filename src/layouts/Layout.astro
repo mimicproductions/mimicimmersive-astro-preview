@@ -17,21 +17,21 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
     <link rel="preload" as="font" type="font/woff2" crossorigin href={route('fonts/inter-text.woff2')} />
     <meta name="theme-color" content="#101211" />
   </head>
-  <body>
+  <body class:list={{'immersive-home': page?.slug === ''}}>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="logo" href={route()} aria-label="Mimic Immersive home"><img src={logo} alt="Mimic Immersive" width="177" height="46" /></a>
       <nav aria-label="Main navigation" id="site-nav">
         {[['Services','services'],['Tech','tech'],['Mimicverse','mimicverse'],['About','about'],['Journal','blog']].map(([label,path]) => <a class:list={{active:active === path}} aria-current={active === path ? 'page' : undefined} href={route(path)}>{label}</a>)}
       </nav>
-      <a class="header-contact" href={route('#contact')}>Start a project <span aria-hidden="true">↗</span></a>
+      <a class="header-contact" href={route('#contact')}>Start a project </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer">
       <div class="footer-top"><a class="footer-logo" href={route()}><img src={logo} width="220" height="57" alt="Mimic Immersive" loading="lazy" /></a><p>Mimic Immersive creates interactive XR experiences using AI avatars, VR, AR, and MR to transform art, entertainment, and storytelling into unforgettable, immersive journeys.</p><div><span class="eyebrow">Find us</span><address>Gerichtstrasse 35<br />13347 Berlin, Germany</address><a href="tel:+493046605444">+49 (0)30 466 05 444</a></div></div>
-      <div class="footer-links"><a href={route('services')}>Services</a><a href={route('tech')}>Tech</a><a href={route('mimicverse')}>Mimicverse</a><a href={route('about')}>About</a><a href={route('blog')}>Journal</a><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com ↗</a></div>
-      <div class="footer-bottom"><span>© 2026 Mimic Immersive by <a href="https://www.mimicproductions.com/" target="_blank" rel="noopener noreferrer">Mimic Productions</a></span><div><a href={route('imprint')}>Imprint</a><a href={route('privacy-policy')}>Privacy Policy</a><a href="https://www.instagram.com/mimic_immersive/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.linkedin.com/company/mimicimmersive/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div><a href="#main">Back to top ↑</a></div>
+      <div class="footer-links"><a href={route('services')}>Services</a><a href={route('tech')}>Tech</a><a href={route('mimicverse')}>Mimicverse</a><a href={route('about')}>About</a><a href={route('blog')}>Journal</a><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a></div>
+      <div class="footer-bottom"><span>© 2026 Mimic Immersive by <a href="https://www.mimicproductions.com/" target="_blank" rel="noopener noreferrer">Mimic Productions</a></span><div><a href={route('imprint')}>Imprint</a><a href={route('privacy-policy')}>Privacy Policy</a><a href="https://www.instagram.com/mimic_immersive/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/mimicimmersive/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><a href="#main">Back to top</a></div>
     </footer>
     <script>
       const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
@@ -43,12 +43,17 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
       const videos = document.querySelectorAll<HTMLVideoElement>('[data-ambient-video]');
       const observer = new IntersectionObserver(entries => entries.forEach(({isIntersecting,target}) => {
         const v = target as HTMLVideoElement;
-        if (isIntersecting && !reduced.matches && document.visibilityState === 'visible' && document.body.dataset.motion !== 'paused') {
+        if (isIntersecting && (!v.closest('[data-scene]') || v.closest<HTMLElement>('[data-scene]')?.dataset.active === 'true') && !reduced.matches && document.visibilityState === 'visible' && document.body.dataset.motion !== 'paused') {
           if (!v.src && v.dataset.src) v.src = v.dataset.src;
           v.muted = true; v.play().catch(() => {});
         } else v.pause();
       }), {rootMargin:'100px'});
       videos.forEach(v => observer.observe(v));
+      document.addEventListener('immersive:scenechange', () => {
+        videos.forEach(v => { const scene=v.closest<HTMLElement>('[data-scene]'); if (!scene) return;
+          if(scene.dataset.active === 'true' && !reduced.matches && document.body.dataset.motion !== 'paused' && !document.hidden){if(!v.src && v.dataset.src)v.src=v.dataset.src;v.muted=true;v.play().catch(()=>{});}else v.pause();
+        });
+      });
       document.querySelector<HTMLButtonElement>('[data-motion-toggle]')?.addEventListener('click', e => {
         const button=e.currentTarget as HTMLButtonElement, paused = document.body.dataset.motion !== 'paused';
         document.body.dataset.motion = paused ? 'paused' : '';

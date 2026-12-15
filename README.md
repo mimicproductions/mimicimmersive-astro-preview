@@ -36,7 +36,7 @@ The homepage and About surfaces use their existing Wix form IDs and published sc
 
 ## Design and accessibility
 
-Original logo; self-hosted Inter with its licence; dark neutral surfaces; restrained lime accent; full-width video hero; staggered service gallery; readable article layouts; category links; local journal search; mobile navigation; visible focus indicators; explicit motion controls; reduced-motion support. Media playback is limited to visible sections and pauses when the tab is hidden.
+Original logo; self-hosted Inter with its licence; dark neutral surfaces; neutral typography; full-screen video hero; six large video panels; scroll-driven scene transitions; readable article layouts; category links; local journal search; mobile navigation; visible focus indicators; explicit motion controls; reduced-motion support. GSAP ScrollTrigger controls parallax, media scaling and caption reveals. Native sticky scenes keep scrolling under the visitor’s control. Only the active gallery video plays; other scenes pause. Reduced-motion mode uses an ordinary static media layout. Media also pauses when the tab is hidden.
 
 Some imagery on the current website is concept imagery. Capability panels are presented as capabilities rather than invented completed client projects. The Doha International Book Fair story links to its existing article.
 
