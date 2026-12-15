@@ -1,0 +1,23 @@
+---
+import {groups,route} from '../data/site';
+import Media from './Media.astro';
+import Contact from './Contact.astro';
+const {page:p}=Astro.props;
+const services=groups(p);
+const labels:Record<string,string>={'XR':'Extended reality','INTERACTIVE AVATARS':'Interactive avatars','EVENTS':'Events','3D MIRROR':'3D mirrors','REAL-TIME LIGHT PAINTINGS':'Real-time light paintings','INTERACTIVE PROJECTION MAPPING':'Projection mapping','INTERACTIVE SHADOW PLAY':'Interactive shadow play','LIVING LIGHT PORTRAITS':'Living light portraits','AI ART':'AI art'};
+---
+<section class="services-hero">
+  <Media image={p.images[0]} video={p.videos[0]} alt="XR art concept from Mimic Immersive’s existing media" eager />
+  <div class="services-hero-copy"><span class="eyebrow">Mimic Immersive / Services</span><h1>{p.blocks[0].text}</h1><a class="text-link" href="#service-index">Explore the services</a></div>
+</section>
+<section class="services-opening section-pad"><span class="eyebrow">Art, technology & participation</span><p>{p.blocks[1].text}</p></section>
+<nav class="service-index" id="service-index" aria-label="Explore services">{services.map((s,i)=><a href={'#'+s.id}><span>{String(i+1).padStart(2,'0')}</span><span>{labels[s.title]||s.title}</span></a>)}</nav>
+<div class="services-editorial">{services.map((s,i)=>{
+ const img=p.images[i+1];const video=img?p.videos.find(v=>img.src.includes(v.videoId)):null;
+ return <section class:list={['service-chapter',{'service-chapter-wide':i===0||i===4||i===9}]} id={s.id}>
+   <div class="service-chapter-heading"><span>{String(i+1).padStart(2,'0')}</span><h2>{labels[s.title]||s.title}</h2></div>
+   {img&&<Media image={img} video={video} alt={`${s.title} concept from the current Mimic Immersive website`} />}
+   <div class="service-chapter-description"><div>{s.paragraphs.map(text=><p>{text}</p>)}</div><a class="text-link" href={route('#contact')}>Discuss this experience</a></div>
+ </section>
+})}</div>
+<Contact />
