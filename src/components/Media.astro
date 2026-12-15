@@ -1,0 +1,9 @@
+---
+import { imageUrl, videoUrl } from '../data/site';
+const { image, video, alt = '', eager = false, class: className = '', controls = false } = Astro.props;
+const src = typeof image === 'string' ? image : image?.src;
+---
+<div class:list={['media', className]}>
+  {src && <img src={imageUrl(src, eager ? 1920 : 1400)} alt={alt || image?.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'auto'} />}
+  {video && <video data-ambient-video data-src={videoUrl(video)} poster={imageUrl(src, eager ? 1920 : 1400)} muted loop playsinline preload="none" aria-label={alt} controls={controls}></video>}
+</div>

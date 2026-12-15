@@ -1,0 +1,20 @@
+---
+import {blog, pages, route} from '../data/site';
+import PostCard from './PostCard.astro';
+import categoryData from '../data/categories.json';
+const { page:p }=Astro.props;
+const category=p.slug.startsWith('blog/categories/')?p.slug.split('/').at(-1):null;
+const categories=pages.filter(x=>x.slug.startsWith('blog/categories/'));
+const categoryNames:Record<string,string>={'immersive-experience':'Immersive Experience','immersive-art':'Immersive Art','interactive-installations':'Interactive Installations','3d':'3D','ai-avatars':'AI Avatars','virtual-reality':'Virtual Reality'};
+// Existing category assignments are captured from the source feed's rendered post links.
+const renderedSlugs=new Set(p.links.filter((l:any)=>l.href.includes('/post/')).map((l:any)=>new URL(l.href).pathname.slice(6)));
+const categoryId=categoryData.find(c=>c.slug===category)?.id;
+const items=category?blog.filter(x=>x.categoryIds.includes(categoryId!)):blog;
+---
+<section class="journal-hero section-pad"><span class="eyebrow">Mimic Immersive / Journal</span><h1>{p.blocks.find((b:any)=>b.tag==='h1')?.text || (category?categoryNames[category]:'The immersive journal.')}</h1><p>Ideas, perspectives and studio stories from the intersection of art, technology and human experience.</p></section>
+<section class="journal-listing section-pad"><div class="journal-tools"><nav class="category-nav" aria-label="Journal categories"><a class:list={{selected:!category}} href={route('blog')}>All stories <span>{blog.length}</span></a>{categories.map(c=><a class:list={{selected:p.slug===c.slug}} href={route(c.slug)}>{categoryNames[c.slug.split('/').at(-1)!]}</a>)}</nav><label class="journal-search"><span class="sr-only">Search journal</span><input type="search" placeholder="Search stories" data-journal-search /><span aria-hidden="true">⌕</span></label></div><p class="search-result" data-search-result aria-live="polite"></p><div class="post-grid journal-grid">{items.map(post=><div data-search-text={(post.title+' '+post.excerpt).toLowerCase()}><PostCard post={post}/></div>)}</div><p class="empty-search" data-empty-search hidden>No stories match your search. Try a different word.</p>{!items.length&&<p>There are no stories in this category yet. <a href={route('blog')}>Browse all stories ↗</a></p>}</section>
+<script>
+  const search=document.querySelector<HTMLInputElement>('[data-journal-search]');
+  const cards=[...document.querySelectorAll<HTMLElement>('[data-search-text]')];
+  search?.addEventListener('input',()=>{const value=search.value.toLowerCase().trim();let visible=0;cards.forEach(card=>{card.hidden=!card.dataset.searchText!.includes(value);if(!card.hidden)visible++});document.querySelector<HTMLElement>('[data-empty-search]')!.hidden=visible!==0;document.querySelector('[data-search-result]')!.textContent=value?`${visible} ${visible===1?'story':'stories'} found`:''});
+</script>

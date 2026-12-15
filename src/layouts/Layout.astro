@@ -1,0 +1,61 @@
+---
+import '../styles/global.css';
+import { route, logo } from '../data/site';
+const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {page?.metas.filter((m: any) => m.name !== 'robots').map((m: any) => <meta {...m} />)}
+    <meta name="robots" content="noindex, nofollow" />
+    {page?.canonical && <link rel="canonical" href={page.canonical} />}
+    {page?.jsonld.map((data: any) => <script type="application/ld+json" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />)}
+    <link rel="icon" type="image/svg+xml" href={route('favicon.svg')} />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href={route('fonts/inter-text.woff2')} />
+    <meta name="theme-color" content="#101211" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="logo" href={route()} aria-label="Mimic Immersive home"><img src={logo} alt="Mimic Immersive" width="177" height="46" /></a>
+      <nav aria-label="Main navigation" id="site-nav">
+        {[['Services','services'],['Tech','tech'],['Mimicverse','mimicverse'],['About','about'],['Journal','blog']].map(([label,path]) => <a class:list={{active:active === path}} aria-current={active === path ? 'page' : undefined} href={route(path)}>{label}</a>)}
+      </nav>
+      <a class="header-contact" href={route('#contact')}>Start a project <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <div class="footer-top"><a class="footer-logo" href={route()}><img src={logo} width="220" height="57" alt="Mimic Immersive" loading="lazy" /></a><p>Mimic Immersive creates interactive XR experiences using AI avatars, VR, AR, and MR to transform art, entertainment, and storytelling into unforgettable, immersive journeys.</p><div><span class="eyebrow">Find us</span><address>Gerichtstrasse 35<br />13347 Berlin, Germany</address><a href="tel:+493046605444">+49 (0)30 466 05 444</a></div></div>
+      <div class="footer-links"><a href={route('services')}>Services</a><a href={route('tech')}>Tech</a><a href={route('mimicverse')}>Mimicverse</a><a href={route('about')}>About</a><a href={route('blog')}>Journal</a><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com ↗</a></div>
+      <div class="footer-bottom"><span>© 2026 Mimic Immersive by <a href="https://www.mimicproductions.com/" target="_blank" rel="noopener noreferrer">Mimic Productions</a></span><div><a href={route('imprint')}>Imprint</a><a href={route('privacy-policy')}>Privacy Policy</a><a href="https://www.instagram.com/mimic_immersive/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.linkedin.com/company/mimicimmersive/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div><a href="#main">Back to top ↑</a></div>
+    </footer>
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
+      function closeMenu() { toggle?.setAttribute('aria-expanded','false'); document.body.classList.remove('nav-open'); }
+      toggle?.addEventListener('click', () => { const open = toggle.getAttribute('aria-expanded') !== 'true'; toggle.setAttribute('aria-expanded', String(open)); toggle.setAttribute('aria-label',open ? 'Close navigation' : 'Open navigation'); document.body.classList.toggle('nav-open',open); });
+      document.querySelectorAll('#site-nav a').forEach(a => a.addEventListener('click',closeMenu));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeMenu(); toggle?.focus(); } });
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const videos = document.querySelectorAll<HTMLVideoElement>('[data-ambient-video]');
+      const observer = new IntersectionObserver(entries => entries.forEach(({isIntersecting,target}) => {
+        const v = target as HTMLVideoElement;
+        if (isIntersecting && !reduced.matches && document.visibilityState === 'visible' && document.body.dataset.motion !== 'paused') {
+          if (!v.src && v.dataset.src) v.src = v.dataset.src;
+          v.muted = true; v.play().catch(() => {});
+        } else v.pause();
+      }), {rootMargin:'100px'});
+      videos.forEach(v => observer.observe(v));
+      document.querySelector<HTMLButtonElement>('[data-motion-toggle]')?.addEventListener('click', e => {
+        const button=e.currentTarget as HTMLButtonElement, paused = document.body.dataset.motion !== 'paused';
+        document.body.dataset.motion = paused ? 'paused' : '';
+        videos.forEach(v => { if (paused) v.pause(); else if (v.getBoundingClientRect().top < innerHeight && v.getBoundingClientRect().bottom > 0) { if(!v.src && v.dataset.src) v.src=v.dataset.src; v.play().catch(()=>{}); } });
+        button.textContent = paused ? 'Play motion' : 'Pause motion'; button.setAttribute('aria-pressed',String(paused));
+      });
+      document.addEventListener('visibilitychange', () => { if (document.hidden) videos.forEach(v=>v.pause()); });
+    </script>
+  </body>
+</html>

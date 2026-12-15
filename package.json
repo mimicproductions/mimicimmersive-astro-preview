@@ -1,0 +1,14 @@
+{
+  "name": "mimicimmersive-astro-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "check:seo": "python3 scripts/check-seo.py"
+  },
+  "dependencies": {
+    "astro": "^7.5.1"
+  }
+}

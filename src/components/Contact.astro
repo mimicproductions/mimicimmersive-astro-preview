@@ -1,0 +1,41 @@
+---
+import schemas from '../data/forms.json';
+import { toForm } from '../wix/forms/forms-core';
+const { about = false } = Astro.props;
+const raw=schemas.find(f=>f.name.includes(about?'About':'Home'))!;
+const form=toForm(raw, (s: any)=> typeof s === 'string' ? s : '');
+---
+<section id="contact" class="contact-section section-pad">
+  <div class="contact-copy"><span class="eyebrow"><span class="live-dot"></span> Start a conversation</span><h2>Let’s build the next<br /><em>immersive experience.</em></h2><p>Reach out to explore how Mimic Immersive can bring your story to life through interactive installations, real time visuals, and unforgettable audience moments.</p><a class="contact-email" href="mailto:info@mimicimmersive.com">info@mimicimmersive.com <span>↗</span></a></div>
+  <div class="enquiry" data-form-id={form.id}>
+    <form class="enquiry-form" aria-label={form.name} novalidate>
+      <div class="fields">{form.fields.filter(f=>!f.hidden).map((field,index)=><div class:list={['field',{'half':index<2}]}><label for={`enquiry-${field.target}`}>{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>{field.control==='textarea'?<textarea rows="4" id={`enquiry-${field.target}`} name={field.target} required={field.required} aria-describedby={`err-${field.target}`} />:<input id={`enquiry-${field.target}`} name={field.target} type={field.control==='email'?'email':'text'} required={field.required} readonly={field.readOnly} placeholder={field.placeholder} aria-describedby={`err-${field.target}`} />}<p class="field-error" id={`err-${field.target}`} hidden aria-live="polite"></p></div>)}</div>
+      <p class="form-notice" role="alert" hidden></p><button class="button light" type="submit" disabled>Send enquiry <span aria-hidden="true">↗</span></button><p class="form-status" aria-live="polite">Connecting enquiry form…</p>
+    </form><div class="form-success" tabindex="-1" role="status" hidden><span class="eyebrow">Message received</span><h3></h3><button type="button" class="text-link" data-reset>Send another enquiry ↗</button></div>
+    <noscript><p>Please email <a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a> to discuss your project.</p></noscript>
+  </div>
+</section>
+<script>
+  import {createFormStore, FORM_ERROR} from '../wix/forms/form-store';
+  document.querySelectorAll<HTMLElement>('.enquiry').forEach(root=>{
+    const element=root.querySelector<HTMLFormElement>('form')!, notice=root.querySelector<HTMLElement>('.form-notice')!, button=element.querySelector<HTMLButtonElement>('[type=submit]')!, status=root.querySelector<HTMLElement>('.form-status')!, success=root.querySelector<HTMLElement>('.form-success')!;
+    const store=createFormStore({formId:root.dataset.formId!});
+    element.addEventListener('input',e=>{const input=e.target as HTMLInputElement; if(input.name)store.setValue(input.name,input.value)});
+    element.addEventListener('focusout',e=>{const input=e.target as HTMLInputElement;if(input.name)store.validate(input.name)});
+    element.addEventListener('submit',async e=>{e.preventDefault();const outcome=await store.submit(e);if(outcome?.url)window.location.assign(outcome.url)});
+    root.querySelector('[data-reset]')?.addEventListener('click',()=>{store.reset();element.reset()});
+    store.subscribe(()=>{
+      const s=store.getState();
+      button.disabled=s.loading||!s.form||s.closed;
+      status.textContent=s.loading?'Connecting enquiry form…':s.closed?(s.form?.disabledMessage||'Please contact us by email.') : '';
+      const message=s.errors[FORM_ERROR]||'';notice.hidden=!message;notice.textContent=message;
+      if(message && !s.form)status.textContent='You can also email info@mimicimmersive.com.';
+      for(const input of element.querySelectorAll<HTMLInputElement|HTMLTextAreaElement>('input,textarea')){
+        const field=s.form?.fields.find(f=>f.target===input.name);if(field){input.required=field.required;input.readOnly=field.readOnly;const label=element.querySelector(`label[for="${input.id}"]`);if(label)label.textContent=field.label+(field.required?' *':'');}
+        const error=s.errors[input.name]||'',target=document.getElementById('err-'+input.name);input.setAttribute('aria-invalid',String(!!error));if(target){target.textContent=error;target.hidden=!error;}
+      }
+      element.hidden=!!s.outcome;success.hidden=!s.outcome;
+      if(s.outcome){success.querySelector('h3')!.textContent=s.outcome.message||'Thanks, we received your submission.';success.focus();}
+    });store.start();
+  });
+</script>

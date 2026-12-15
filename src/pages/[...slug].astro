@@ -1,0 +1,13 @@
+---
+import {pages} from '../data/site';
+import Layout from '../layouts/Layout.astro';
+import Home from '../components/Home.astro';
+import ContentPage from '../components/ContentPage.astro';
+import Journal from '../components/Journal.astro';
+import Article from '../components/Article.astro';
+export function getStaticPaths(){return [...new Map(pages.map(page=>[page.slug,page])).values()].map(page=>({params:{slug:page.slug||undefined},props:{page}}));}
+const {page}=Astro.props;
+---
+<Layout page={page} active={page.slug.startsWith('post/')||page.slug.startsWith('blog')?'blog':page.slug}>
+  {page.slug===''?<Home />:page.slug.startsWith('post/')?<Article page={page}/>:page.slug.startsWith('blog')?<Journal page={page}/>:['services','tech','about','mimicverse'].includes(page.slug)?<ContentPage page={page}/>:<section class="legal-page section-pad"><span class="eyebrow">Mimic Immersive</span><h1>{page.slug==='imprint'?'Imprint':'Privacy Policy'}</h1>{page.blocks.map((b:any)=><p>{b.text}</p>)}{page.slug==='privacy-policy'&&<p>For privacy enquiries, contact <a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a>.</p>}</section>}
+</Layout>
