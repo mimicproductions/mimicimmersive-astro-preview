@@ -27,3 +27,12 @@ export function groups(page: any) {
   }
   return list;
 }
+
+// Mimic Minds' existing Conversational AI avatar film.
+export const mimicMindsAvatar = {
+  image: {
+    src: 'https://static.wixstatic.com/media/08bc45_cf56f86def4b42e29a24071f37ad28c4f001.jpg',
+    alt: 'Red-haired conversational AI avatar from Mimic Minds'
+  },
+  video: { qualities: [{ quality: '720p', url: 'video/08bc45_cf56f86def4b42e29a24071f37ad28c4/720p/mp4/file.mp4' }] }
+};
