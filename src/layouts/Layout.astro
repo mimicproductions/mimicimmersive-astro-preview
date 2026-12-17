@@ -79,6 +79,7 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
           if(scene.dataset.active === 'true' && !reduced.matches && document.body.dataset.motion !== 'paused' && !document.hidden){if(!v.src && v.dataset.src)v.src=v.dataset.src;v.muted=true;v.play().catch(()=>{});}else v.pause();
         });
       });
+      reduced.addEventListener('change', e => { if (e.matches) videos.forEach(v => v.pause()); });
       document.addEventListener('visibilitychange', () => { if (document.hidden) videos.forEach(v=>v.pause()); });
     </script>
   </body>

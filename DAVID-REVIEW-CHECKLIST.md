@@ -1,0 +1,25 @@
+# Mimic Immersive preview: David’s feedback
+
+Scope confirmed on 17 December: continue only in the Mimic Immersive headless preview. Digital Fashion and other Wix sites are outside this review.
+
+| David’s note | Preview status |
+| --- | --- |
+| Scanning image incorrectly used for motion capture | Corrected. The camera rig is assigned to 3D scanning; the performer/tracking image is assigned to motion capture. |
+| VR image incorrectly used for 3D scanning | Corrected. The headset image is assigned to VR. |
+| Use suitable reference-inspired imagery | Added four original concepts for spatial design, interactive projected floors, digital mirrors and holographic displays, plus original AR-wayfinding and 3D-cinema illustrations. Concept imagery is labelled. |
+| Remove visible pause-motion buttons | Removed throughout the shared preview components. Reduced-motion preferences still pause ambient media, including when the device preference changes during viewing. |
+| Add explanatory text to full-screen visuals | Homepage films and page heroes have persistent headings/descriptions. |
+| Old location image | Removed from About and the maintained source model. |
+| Old street/postcode | Current address used in the shared footer, About, imprint, privacy policy and structured data: August-Bebel-Str. 26, 14482 Potsdam, Germany. |
+| Cinema picture used for projection mapping | Replaced with projection-mapping imagery in the journal cover and affected article body. |
+| Billboard picture used for real-time interactive experiences | Replaced with a real-time interactive scene. |
+| Doha concept/photo composite | Replaced with the real red/plum installation photographs. |
+| Unrelated image for AR wayfinding | Replaced with phone-based navigation imagery. |
+| 3D cinema should show depth beyond the screen, without a Captain Marvel lookalike | Replaced with an original mechanical-bird cinema concept. |
+| Review the whole website before sending it back | Reviewed all 44 content routes, including 30 posts and six category pages. Existing evidence covers image loading, image subjects, old-address text, internal links, mobile/desktop layouts and heading sizes. |
+| Titles too large in some places and too small in others | Shared responsive scales now govern page, section, card and article headings. 132 route/viewport checks at 390, 768 and 1440px passed. |
+| Privacy policy missing | Adapted from Mimic Productions’ policy to this preview’s actual hosting, forms and media. All contact forms link to it. |
+
+The final follow-up also improves the contrast of the new concept-image caption. See FINAL-REVIEW.md for the complete 30-post coverage table and earlier image corrections.
+
+No live Digital Fashion edits were saved or published. The live Mimic Immersive footer was separately corrected in Wix before the scope was narrowed; that is distinct from this preview deployment.
