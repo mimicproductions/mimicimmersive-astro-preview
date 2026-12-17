@@ -29,11 +29,10 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer">
-      <div class="footer-top"><a class="footer-logo" href={route()}><img src={logo} width="220" height="57" alt="Mimic Immersive" loading="lazy" /></a><p>Mimic Immersive creates interactive XR experiences using AI avatars, VR, AR, and MR to transform art, entertainment, and storytelling into unforgettable, immersive journeys.</p><div><span class="eyebrow">Find us</span><address>Gerichtstrasse 35<br />13347 Berlin, Germany</address><a href="tel:+493046605444">+49 (0)30 466 05 444</a></div></div>
+      <div class="footer-top"><a class="footer-logo" href={route()}><img src={logo} width="220" height="57" alt="Mimic Immersive" loading="lazy" /></a><p>Mimic Immersive creates interactive XR experiences using AI avatars, VR, AR, and MR to transform art, entertainment, and storytelling into unforgettable, immersive journeys.</p><div><span class="eyebrow">Find us</span><address>August-Bebel-Str. 26<br />14482 Potsdam, Germany</address><a href="tel:+493046605444">+49 (0)30 466 05 444</a></div></div>
       <div class="footer-links"><a href={route('services')}>Services</a><a href={route('tech')}>Tech</a><a href={route('mimicverse')}>Mimicverse</a><a href={route('about')}>About</a><a href={route('blog')}>Journal</a><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a></div>
       <div class="footer-bottom"><span>© 2026 Mimic Immersive by <a href="https://www.mimicproductions.com/" target="_blank" rel="noopener noreferrer">Mimic Productions</a></span><div><a href={route('imprint')}>Imprint</a><a href={route('privacy-policy')}>Privacy Policy</a><a href="https://www.instagram.com/mimic_immersive/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/mimicimmersive/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><a href="#main">Back to top</a></div>
     </footer>
-    {page?.slug && page?.videos?.length > 0 && <div class="immersive-controls"><button class="motion-toggle" data-motion-toggle aria-pressed="false">Pause motion</button></div>}
     <script>
       import { gsap } from 'gsap';
       import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -79,12 +78,6 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
         videos.forEach(v => { const scene=v.closest<HTMLElement>('[data-scene]'); if (!scene) return;
           if(scene.dataset.active === 'true' && !reduced.matches && document.body.dataset.motion !== 'paused' && !document.hidden){if(!v.src && v.dataset.src)v.src=v.dataset.src;v.muted=true;v.play().catch(()=>{});}else v.pause();
         });
-      });
-      document.querySelector<HTMLButtonElement>('[data-motion-toggle]')?.addEventListener('click', e => {
-        const button=e.currentTarget as HTMLButtonElement, paused = document.body.dataset.motion !== 'paused';
-        document.body.dataset.motion = paused ? 'paused' : '';
-        videos.forEach(v => { if (paused) v.pause(); else if ((!v.closest('[data-scene]') || v.closest<HTMLElement>('[data-scene]')?.dataset.active === 'true') && v.getBoundingClientRect().top < innerHeight && v.getBoundingClientRect().bottom > 0) { if(!v.src && v.dataset.src) v.src=v.dataset.src; v.play().catch(()=>{}); } });
-        button.textContent = paused ? 'Play motion' : 'Pause motion'; button.setAttribute('aria-pressed',String(paused));
       });
       document.addEventListener('visibilitychange', () => { if (document.hidden) videos.forEach(v=>v.pause()); });
     </script>
