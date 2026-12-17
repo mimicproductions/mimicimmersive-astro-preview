@@ -7,7 +7,7 @@ const list=groups(p), intro=p.blocks[1]?.tag==='p'?p.blocks[1].text:'';
 const names:Record<string,string>={services:'What we create',tech:'How we create',about:'Inside the studio',mimicverse:'One creative ecosystem'};
 const external:Record<string,string>={'Mimic Productions':'https://www.mimicproductions.com/','Mimic Minds':'https://www.mimicminds.com/','Mimic XR':'https://www.mimicxr.com/','Mimic Well Being':'https://www.mimicwellbeing.com/','Mimic Education':'https://www.mimiceducation.com/','Mimic Advertising':'https://www.mimicadvertising.com/'};
 ---
-<section class="page-hero section-pad"><div class="page-hero-heading"><span class="eyebrow">{names[p.slug]}</span><h1>{p.blocks[0]?.text || p.title.split('|')[0]}</h1>{intro&&<p>{intro}</p>}</div><Media image={p.images[0]} video={p.videos[0]} alt={`${p.slug==='about'?'Mimic Immersive studio':'Immersive experience concept'} from the existing Mimic Immersive website`} eager /><span class="page-hero-footer eyebrow">Art / Technology / Interaction</span></section>
+<section class="page-hero section-pad"><div class="page-hero-heading"><span class="eyebrow">{names[p.slug]}</span><h1>{p.blocks[0]?.text || p.title.split('|')[0]}</h1>{intro&&<p>{intro}</p>}</div><Media image={p.images[0]} video={p.videos[0]} alt="Immersive art installation concept" eager /><span class="page-hero-footer eyebrow">Art / Technology / Interaction</span></section>
 <div class="content-navigation section-pad"><span class="eyebrow">Explore {p.slug==='about'?'the studio':p.slug}</span><div>{list.map(g=><a href={'#'+g.id}>{g.title}</a>)}</div></div>
 <div class="content-sections">{list.map((g,index)=>{
  const isAvatar=g.id==='interactive-avatars';

@@ -16,7 +16,8 @@ export const videoUrl = (video: any) => video?.qualities?.length
   ? `https://video.wixstatic.com/${(video.qualities.find((q: any) => q.quality === '720p') || video.qualities.at(-1)).url}` : '';
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export function localLinks(html: string) {
-  return html.replace(/href="https:\/\/www\.mimicimmersive\.com(\/?[^"<> ]*)"/g, (_, path) => `href="${route(path)}"`);
+  const aliases:Record<string,string>={'/contact':'/#contact','/contact/':'/#contact','/#contact-us':'/#contact','/post/immersive-retail-experiences-practical-guide-brands':'/post/immersive-retail-experiences-guide-for-brands'};
+  return html.replace(/src="https:\/\/mimicproductions\.github\.io\/mimicimmersive-astro-preview\/([^"<> ]*)"/g, (_, path) => `src="${route(path)}"`).replace(/href="https:\/\/www\.mimicimmersive\.com(\/?[^"<> ]*)"/g, (_, path) => `href="${route(aliases[path]||path)}"`);
 }
 export const logo = 'https://static.wixstatic.com/media/c0d39c_4ae1527712004fef829cfad7ef8a000f~mv2.png/v1/crop/x_0,y_711,w_1920,h_499/fill/w_354,h_92,al_c,q_85/mimic%20immersive%20logo.png';
 export function groups(page: any) {
@@ -45,7 +46,7 @@ export function sectionMedia(page: any, id: string) {
   const tech = pageFor('tech'), services = pageFor('services');
   const mapping: Record<string, Record<string, any>> = {
     tech: {'immersive-art':tech.images[1], 'virtual-reality':tech.images[4], 'interactive-projection-mapping':services.images[7], 'xr':tech.images[6], '3d-scanning':tech.images[7], 'motion-capture':tech.images[9]},
-    services: {'xr':services.images[1], 'events':pageFor('').images[2], '3d-mirror':services.images[4], 'real-time-light-paintings':services.images[5], 'holographic-experiences':services.images[6], 'interactive-projection-mapping':services.images[7], 'interactive-shadow-play':services.images[8], 'living-light-portraits':services.images[9], 'ai-art':services.images[10]},
+    services: {'xr':services.images[1], 'events':pageFor('').images[2], '3d-mirror':services.images[4], 'real-time-light-paintings':services.images[5], 'holographic-experiences':{src:'https://static.wixstatic.com/media/2471da_4be2b1d36415449e8edba0b0eef4df8e~mv2.png',alt:'Life-size digital presenter in a transparent event display, concept illustration'}, 'interactive-projection-mapping':services.images[7], 'interactive-shadow-play':services.images[8], 'living-light-portraits':services.images[9], 'ai-art':services.images[10]},
     about: {'about-our-founder':page.images[1], 'photorealism-is-in-our-dna':page.images[2]}
   };
   const image = mapping[page.slug]?.[id];

@@ -150,3 +150,5 @@ body:has(.services-hero) main,body:has(.page-hero) main{padding-top:0}
 .film-caption p{color:#f2f2e9;font-size:14px;line-height:1.6;max-width:520px;margin-top:12px}.story-art-overlay{position:absolute;bottom:40px;left:var(--pad);z-index:2}.story-art-overlay h2{position:static!important}.story-art-overlay p{color:#fff;margin-top:18px;max-width:520px;font-size:15px;line-height:1.6}.story-art-film:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(0deg,#000b,transparent);pointer-events:none}.story-art-overlay{z-index:3}@media(max-width:540px){.film-caption p{font-size:12px;max-width:290px}.story-art-overlay{bottom:28px}.story-art-overlay p{font-size:13px;max-width:290px}}
 
 .story-exhibition-image>.media{height:auto;aspect-ratio:1088/584;background:transparent}.story-exhibition-image>.media>img{display:block;object-fit:contain}
+
+.article-cover-note{margin:0;padding:12px var(--pad);font-size:12px;color:var(--muted);background:var(--bg)}.article-body figcaption{margin-top:10px;font-size:12px;color:var(--muted)}.legal-page address{font-style:normal;line-height:1.8;margin:20px 0}
