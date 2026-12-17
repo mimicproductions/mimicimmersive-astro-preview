@@ -69,3 +69,5 @@ Only the GitHub preview was changed. Browser contexts blocked service workers an
 | How Brands Use Interactive Avatars to Build Immersive Customer Journeys? | Reviewed | Passed |
 | Creating Groundbreaking 3D Media Pipelines for Real-Time Experiences | Reviewed | Passed |
 | How Do Immersive Experiences Improve Brand Engagement? | Reviewed | Passed |
+
+Typography review, 17 December: replaced conflicting title rules (including section titles up to 130px and a homepage title capped at 42px) with shared responsive scales. Page titles: 32–38px on phones, up to 68px on larger screens. Section headings: 28–34px on phones, up to 52px on larger screens. Card titles: 22–26px. All 44 routes checked at 390, 768 and 1440px: 132 route/viewport checks, no horizontal overflow or clipped headings. Build and SEO checks pass.
