@@ -16,7 +16,8 @@ const labels:Record<string,string>={'XR':'Extended reality','INTERACTIVE AVATARS
  const isAvatar=s.id==='interactive-avatars';const {image:img,video}=sectionMedia(s.id==='motion-capture'?pageFor('tech'):p,s.id);
  return <section class:list={['service-chapter',{'service-chapter-wide':i===0||i===4||i===9}]} id={s.id}>
    <div class="service-chapter-heading"><span>{String(i+1).padStart(2,'0')}</span><h2>{labels[s.title]||s.title}</h2></div>
-   {img&&<Media image={img} video={video} alt={isAvatar?mimicMindsAvatar.image.alt:`${s.title} concept from the current Mimic Immersive website`} />}
+   {img&&<Media image={img} video={video} alt={isAvatar?mimicMindsAvatar.image.alt:img.alt||`${s.title} concept illustration`} />}
+   {img?.alt?.includes('original concept illustration')&&<p class="article-cover-note">Original concept illustration</p>}
    <div class="service-chapter-description"><div>{s.paragraphs.map(text=><p>{text}</p>)}</div><a class="text-link" href={route('#contact')}>Discuss this experience</a></div>
  </section>
 })}</div>

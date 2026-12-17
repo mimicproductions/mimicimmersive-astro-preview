@@ -46,10 +46,12 @@ export function sectionMedia(page: any, id: string) {
   const tech = pageFor('tech'), services = pageFor('services');
   const mapping: Record<string, Record<string, any>> = {
     tech: {'immersive-art':tech.images[1], 'virtual-reality':tech.images[4], 'interactive-projection-mapping':services.images[7], 'xr':tech.images[6], '3d-scanning':tech.images[7], 'motion-capture':tech.images[9]},
-    services: {'xr':services.images[1], 'events':pageFor('').images[2], '3d-mirror':services.images[4], 'real-time-light-paintings':services.images[5], 'holographic-experiences':{src:'https://static.wixstatic.com/media/2471da_4be2b1d36415449e8edba0b0eef4df8e~mv2.png',alt:'Life-size digital presenter in a transparent event display, concept illustration'}, 'interactive-projection-mapping':services.images[7], 'interactive-shadow-play':services.images[8], 'living-light-portraits':services.images[9], 'ai-art':services.images[10]},
+    services: {'xr':originalConcepts['interactive-floor'], 'events':originalConcepts['experience-design'], '3d-mirror':originalConcepts['digital-mirror'], 'real-time-light-paintings':services.images[5], 'holographic-experiences':originalConcepts['holographic-display'], 'interactive-projection-mapping':services.images[7], 'interactive-shadow-play':services.images[8], 'living-light-portraits':services.images[9], 'ai-art':services.images[10]},
     about: {'about-our-founder':page.images[1], 'photorealism-is-in-our-dna':page.images[2]}
   };
   const image = mapping[page.slug]?.[id];
   const video = image ? [...page.videos,...services.videos].find((v:any)=>image.src.includes(v.videoId)) : null;
   return {image, video};
 }
+
+export const originalConcepts = {"experience-design": {"src": "https://mimicproductions.github.io/mimicimmersive-astro-preview/concept-experience-design.png", "alt": "Visitor-responsive amber and turquoise wall installation with curved scrims, original concept illustration"}, "interactive-floor": {"src": "https://mimicproductions.github.io/mimicimmersive-astro-preview/concept-interactive-floor.png", "alt": "Four visitors create ribbons of projected light through their steps, original concept illustration"}, "digital-mirror": {"src": "https://mimicproductions.github.io/mimicimmersive-astro-preview/concept-digital-mirror.png", "alt": "A visitor raises her hand to a matching glass-like digital avatar, original concept illustration"}, "holographic-display": {"src": "https://mimicproductions.github.io/mimicimmersive-astro-preview/concept-holographic-display.png", "alt": "Floating botanical light sculpture inside a transparent display, original concept illustration"}};
