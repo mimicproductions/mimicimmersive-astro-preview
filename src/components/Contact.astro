@@ -1,7 +1,7 @@
 ---
 import schemas from '../data/forms.json';
 import Media from './Media.astro';
-import {pageFor} from '../data/site';
+import {pageFor,route} from '../data/site';
 import { toForm } from '../wix/forms/forms-core';
 const { about = false, cinematic = false } = Astro.props;
 const mediaPage=pageFor('');
@@ -14,7 +14,7 @@ const form=toForm(raw, (s: any)=> typeof s === 'string' ? s : '');
   <div class="enquiry" data-form-id={form.id}>
     <form class="enquiry-form" aria-label={form.name} novalidate>
       <div class="fields">{form.fields.filter(f=>!f.hidden).map((field,index)=><div class:list={['field',{'half':index<2}]}><label for={`enquiry-${field.target}`}>{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>{field.control==='textarea'?<textarea rows="4" id={`enquiry-${field.target}`} name={field.target} required={field.required} aria-describedby={`err-${field.target}`} />:<input id={`enquiry-${field.target}`} name={field.target} type={field.control==='email'?'email':'text'} required={field.required} readonly={field.readOnly} placeholder={field.placeholder} aria-describedby={`err-${field.target}`} />}<p class="field-error" id={`err-${field.target}`} hidden aria-live="polite"></p></div>)}</div>
-      <p class="form-notice" role="alert" hidden></p><button class="button light" type="submit" disabled>Send enquiry </button><p class="form-status" aria-live="polite">Connecting enquiry form…</p>
+      <p class="form-privacy">We use your details to respond to your enquiry. Read our <a href={route('privacy-policy')}>Privacy Policy</a>.</p><p class="form-notice" role="alert" hidden></p><button class="button light" type="submit" disabled>Send enquiry </button><p class="form-status" aria-live="polite">Connecting enquiry form…</p>
     </form><div class="form-success" tabindex="-1" role="status" hidden><span class="eyebrow">Message received</span><h3></h3><button type="button" class="text-link" data-reset>Send another enquiry</button></div>
     <noscript><p>Please email <a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a> to discuss your project.</p></noscript>
   </div>

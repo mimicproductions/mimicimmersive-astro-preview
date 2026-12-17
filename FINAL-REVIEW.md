@@ -4,7 +4,7 @@ Reviewed 44 content routes (8 main pages, 30 blog posts and 6 category pages), p
 
 ## Result
 
-No remaining image-subject or old-address problems found in this pass after the corrections below. One content item remains open: the privacy policy.
+No remaining image-subject or old-address problems found in this pass after the corrections below. The privacy-policy gap was subsequently resolved on 17 December 2026 using Mimic Productions’ policy as a starting point and the preview’s actual services.
 
 - All 44 content routes returned HTTP 200, with one H1 each.
 - No broken rendered images, browser page errors or horizontal overflow in the desktop/mobile checks.
@@ -23,9 +23,9 @@ No remaining image-subject or old-address problems found in this pass after the 
 - Added the verified company name and current address to the imprint; removed stale unused location data and the old location photograph from the maintained About snapshot.
 - Confirmed the earlier homepage, Doha, scanning/motion-capture, visible-caption and pause-button fixes remain in place.
 
-## Open item: privacy policy
+## Privacy policy: resolved
 
-The current live page, https://www.mimicimmersive.com/privacy-policy, contains no policy text in either its source or its rendered page. The preview now states that the policy is unavailable and supplies the privacy-enquiry email. Approved policy text is still required to complete that page. No policy was invented or copied from another business.
+The live Mimic Immersive policy page was empty. Following the owner’s instruction, the preview policy was adapted from https://www.mimicproductions.com/privacy. It identifies MP Mimic Productions GmbH, the current Potsdam address and Mimic Immersive contact email. Hosting, Wix forms/media and browser storage are described for this GitHub preview; unused analytics/newsletter integrations are not presented as active. The contact forms link to the policy. See PRIVACY-ADAPTATION.md for sources and scope.
 
 ## Address source
 
