@@ -760,7 +760,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Interactive Shadow Play",
-              "description": "Motion-capture experiences that translate visitor gestures into live colourful shadow projections."
+              "description": "Movement-tracking experiences that translate visitor gestures into live colourful shadow projections."
             }
           },
           {
@@ -906,8 +906,8 @@
       },
       {
         "tag": "p",
-        "text": "We offer interactive motion capture technology that transforms visitors’ movements into colorful, dynamic light shadows on a large screen. This immersive experience turns simple gestures into vibrant, ever-changing displays, blending art and technology to create engaging, visually captivating interactions for audiences of all ages.",
-        "html": "<span style=\"font-size:18px;\" class=\"wixui-rich-text__text\">We offer interactive motion capture technology that transforms visitors’ movements into colorful, dynamic light shadows on a large screen. This immersive experience turns simple gestures into vibrant, ever-changing displays, blending art and technology to create engaging, visually captivating interactions for audiences of all ages.</span>",
+        "text": "We offer movement-tracking technology that transforms visitors’ movements into colorful, dynamic light shadows on a large screen. This immersive experience turns simple gestures into vibrant, ever-changing displays, blending art and technology to create engaging, visually captivating interactions for audiences of all ages.",
+        "html": "<span style=\"font-size:18px;\" class=\"wixui-rich-text__text\">We offer movement-tracking technology that transforms visitors’ movements into colorful, dynamic light shadows on a large screen. This immersive experience turns simple gestures into vibrant, ever-changing displays, blending art and technology to create engaging, visually captivating interactions for audiences of all ages.</span>",
         "id": ""
       },
       {
@@ -918,8 +918,8 @@
       },
       {
         "tag": "p",
-        "text": "We provide motion capture technology to create animated light portraits that mirror visitors' faces in real time. Projected onto a canvas or wall, these personalized portraits offer an immersive visual experience, dynamically reflecting each visitor’s emotions and movements through vibrant, interactive light displays.",
-        "html": "<span style=\"font-size:18px;\" class=\"wixui-rich-text__text\"><span style=\"color:#000000;\" class=\"wixui-rich-text__text\">We provide motion capture technology to create animated light portraits that mirror visitors' faces in real time. Projected onto a canvas or wall, these personalized portraits offer an immersive visual experience, dynamically reflecting each visitor’s emotions and movements through vibrant, interactive light displays.</span></span>",
+        "text": "We provide real-time face tracking to create animated light portraits that mirror visitors' faces in real time. Projected onto a canvas or wall, these personalized portraits offer an immersive visual experience, dynamically reflecting each visitor’s emotions and movements through vibrant, interactive light displays.",
+        "html": "<span style=\"font-size:18px;\" class=\"wixui-rich-text__text\"><span style=\"color:#000000;\" class=\"wixui-rich-text__text\">We provide real-time face tracking to create animated light portraits that mirror visitors' faces in real time. Projected onto a canvas or wall, these personalized portraits offer an immersive visual experience, dynamically reflecting each visitor’s emotions and movements through vibrant, interactive light displays.</span></span>",
         "id": ""
       },
       {
@@ -1185,9 +1185,9 @@
       "INTERACTIVE PROJECTION MAPPING",
       "Mimic Immersive creates projection-mapped displays that transform physical surfaces into interactive, visually striking experiences. By responding to objects and movements, our technology turns ordinary spaces into dynamic art installations, blending light, motion, and environment to captivate audiences and redefine immersive storytelling.",
       "INTERACTIVE SHADOW PLAY",
-      "We offer interactive motion capture technology that transforms visitors’ movements into colorful, dynamic light shadows on a large screen. This immersive experience turns simple gestures into vibrant, ever-changing displays, blending art and technology to create engaging, visually captivating interactions for audiences of all ages.",
+      "We offer movement-tracking technology that transforms visitors’ movements into colorful, dynamic light shadows on a large screen. This immersive experience turns simple gestures into vibrant, ever-changing displays, blending art and technology to create engaging, visually captivating interactions for audiences of all ages.",
       "LIVING LIGHT PORTRAITS",
-      "We provide motion capture technology to create animated light portraits that mirror visitors' faces in real time. Projected onto a canvas or wall, these personalized portraits offer an immersive visual experience, dynamically reflecting each visitor’s emotions and movements through vibrant, interactive light displays.",
+      "We provide real-time face tracking to create animated light portraits that mirror visitors' faces in real time. Projected onto a canvas or wall, these personalized portraits offer an immersive visual experience, dynamically reflecting each visitor’s emotions and movements through vibrant, interactive light displays.",
       "AI ART",
       "We use AI-generated imagery to create evolving light art projections, transforming objects and buildings with dynamic visuals. These immersive projections generate unique textures and patterns, blending technology and creativity to craft ever-changing, interactive experiences that captivate audiences and redefine spatial storytelling."
     ]
