@@ -1,9 +1,8 @@
 ---
-import { route, imageUrl } from '../data/site';
+import { route } from '../data/site';
 const { post, large = false } = Astro.props;
-const cover=post.media?.wixMedia?.image?.url || post.heroImage?.url;
 ---
 <a class:list={['post-card',{'post-card-large':large}]} href={route('post/'+post.slug)}>
-  <div class="post-image">{cover && <img src={imageUrl(cover,1200)} alt={post.media?.altText||post.heroImage?.altText||post.title} loading="lazy" decoding="async" />}</div>
+  <span class="post-read-marker" aria-hidden="true">↗</span>
   <div class="post-meta"><span>Journal</span><span>{post.minutesToRead} min read</span></div><h3>{post.title}</h3><p>{post.excerpt}</p>
 </a>

@@ -1,5 +1,5 @@
 ---
-import {groups, route, imageUrl, slugify, mimicMindsAvatar, sectionMedia} from '../data/site';
+import {groups, route, sectionMedia, originalConcepts} from '../data/site';
 import Media from './Media.astro';
 import Contact from './Contact.astro';
 const { page:p }=Astro.props;
@@ -7,16 +7,15 @@ const list=groups(p), intro=p.blocks[1]?.tag==='p'?p.blocks[1].text:'';
 const names:Record<string,string>={services:'What we create',tech:'How we create',about:'Inside the studio',mimicverse:'One creative ecosystem'};
 const external:Record<string,string>={'Mimic Productions':'https://www.mimicproductions.com/','Mimic Minds':'https://www.mimicminds.com/','Mimic XR':'https://www.mimicxr.com/','Mimic Well Being':'https://www.mimicwellbeing.com/','Mimic Education':'https://www.mimiceducation.com/','Mimic Advertising':'https://www.mimicadvertising.com/'};
 ---
-<section class="page-hero section-pad"><div class="page-hero-heading"><span class="eyebrow">{names[p.slug]}</span><h1>{p.blocks[0]?.text || p.title.split('|')[0]}</h1>{intro&&<p>{intro}</p>}</div><Media image={p.images[0]} video={p.videos[0]} alt="Immersive art installation concept" eager /><span class="page-hero-footer eyebrow">Art / Technology / Interaction</span></section>
+<section class="page-hero section-pad"><div class="page-hero-heading"><span class="eyebrow">{names[p.slug]}</span><h1>{p.blocks[0]?.text || p.title.split('|')[0]}</h1>{intro&&<p>{intro}</p>}</div><Media image={p.slug==='tech'?{src:route('motion/signal-field.jpg')}:p.slug==='mimicverse'?originalConcepts['network-hero']:p.images[0]} video={p.slug==='tech'?{src:route('motion/signal-field.mp4')}:p.slug==='mimicverse'?null:p.videos[0]} alt={p.slug==='tech'?'Original motion study of a spatial signal field':p.slug==='mimicverse'?originalConcepts['network-hero'].alt:'Immersive gallery with colorful illuminated columns and digital artworks'} eager /><span class="page-hero-footer eyebrow">{p.slug==='tech'?'Original motion study / spatial signals':p.slug==='mimicverse'?'Original concept illustration / connected studios':'Art / Technology / Interaction'}</span></section>
 <div class="content-navigation section-pad"><span class="eyebrow">Explore {p.slug==='about'?'the studio':p.slug}</span><div>{list.map(g=><a href={'#'+g.id}>{g.title}</a>)}</div></div>
 <div class="content-sections">{list.map((g,index)=>{
- const isAvatar=g.id==='interactive-avatars';
  const mapped=sectionMedia(p,g.id);
- const img=p.slug==='mimicverse'?p.images[index+1]:mapped.image;
+ const img=p.slug==='mimicverse'?(index===0?null:p.images[index+1]):mapped.image;
  const video=p.slug==='mimicverse'?p.videos.find((v:any)=>img?.src.includes(v.videoId)):mapped.video;
  return <section class:list={['content-section','section-pad',{'reverse':index%2===1,'text-only':!img}]} id={g.id}>
    <div class="content-section-copy"><span class="eyebrow">{String(index+1).padStart(2,'0')} / {names[p.slug]}</span><h2>{g.title}</h2>{g.paragraphs.map((text:string)=><p>{text}</p>)}{p.slug==='mimicverse'&&external[g.title]?<a class="text-link" href={external[g.title]} target="_blank" rel="noopener noreferrer">Explore {g.title} </a>:<a class="text-link" href={route('#contact')}>Discuss a project </a>}</div>
-   {img&&<Media image={img} video={video} alt={isAvatar?mimicMindsAvatar.image.alt:p.slug==='about'&&index===0?'David Bennett, founder of Mimic Productions and Mimic Immersive':img.alt.replace(/\.png|\.jpg/g,'').startsWith('dbennett')?`${g.title} concept from Mimic Immersive’s existing media`:img.alt||`${g.title}, Mimic Immersive media`} />}
+   {img&&<Media image={img} video={video} alt={p.slug==='about'&&index===0?'David Bennett, founder of Mimic Productions and Mimic Immersive':img.alt.replace(/\.png|\.jpg/g,'').startsWith('dbennett')?`${g.title} concept from Mimic Immersive’s existing media`:img.alt||`${g.title}, Mimic Immersive media`} />}
  </section>
 })}</div>
 <Contact about={p.slug==='about'} />

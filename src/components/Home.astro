@@ -53,7 +53,7 @@ const films=[
       const media=scene.querySelector('.media')!;
       gsap.fromTo(media,{scale:1.12},{scale:1,ease:'none',scrollTrigger:{trigger:scene,start:'top bottom',end:'top top',scrub:.7,onUpdate:updateScene}});
 
-      scene.addEventListener('focusin',()=>{if(scene.matches(':focus-visible'))window.scrollTo({top:gallery.getBoundingClientRect().top+scrollY+i*scene.offsetHeight,behavior:'instant'});});
+
     });
     const onScroll=()=>updateScene();
     window.addEventListener('scroll',onScroll,{passive:true});updateScene();

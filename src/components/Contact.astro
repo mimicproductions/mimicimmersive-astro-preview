@@ -9,7 +9,7 @@ const raw=schemas.find(f=>f.name.includes(about?'About':'Home'))!;
 const form=toForm(raw, (s: any)=> typeof s === 'string' ? s : '');
 ---
 <section id="contact" class:list={['contact-section','section-pad',{'contact-cinematic':cinematic}]}>
-  {cinematic&&<div class="contact-cinematic-film"><Media image={mediaPage.images[2]} video={mediaPage.videos[1]} alt="Immersive light environment from Mimic Immersive’s existing media" /></div>}
+  {cinematic&&<div class="contact-cinematic-film"><Media image={{src:route('motion/kinetic-fins.jpg')}} video={{src:route('motion/kinetic-fins.mp4')}} alt="Original motion study of rotating copper light fins" /></div>}
   <div class="contact-copy"><h2>{cinematic?'Let’s build the next immersive experience.':'Start a project.'}</h2><p>Reach out to explore how Mimic Immersive can bring your story to life through interactive installations, real time visuals, and unforgettable audience moments.</p><a class="contact-email" href="mailto:info@mimicimmersive.com">info@mimicimmersive.com </a></div>
   <div class="enquiry" data-form-id={form.id}>
     <form class="enquiry-form" aria-label={form.name} novalidate>

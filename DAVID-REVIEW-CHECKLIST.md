@@ -16,6 +16,8 @@ Scope confirmed on 17 December: continue only in the Mimic Immersive headless pr
 | Doha concept/photo composite | Replaced with the real red/plum installation photographs. |
 | Unrelated image for AR wayfinding | Replaced with phone-based navigation imagery. |
 | 3D cinema should show depth beyond the screen, without a Captain Marvel lookalike | Replaced with an original mechanical-bird cinema concept. |
+| Avoid repeated images within this website | Completed for this preview. All 30 covers are distinct. Editorial media has one placement; text links replace repeated archive thumbnails. Identity, known duplicate-upload aliases and local file hashes are checked before deployment. |
+| Add suitable short videos and improve design | Added four original six-second code motion studies, 12 new concept illustrations, explanatory diagrams, a responsive homepage gallery and clearer Services layouts. |
 | Review the whole website before sending it back | Reviewed all 44 content routes, including 30 posts and six category pages. Existing evidence covers image loading, image subjects, old-address text, internal links, mobile/desktop layouts and heading sizes. |
 | Titles too large in some places and too small in others | Shared responsive scales now govern page, section, card and article headings. 132 route/viewport checks at 390, 768 and 1440px passed. |
 | Privacy policy missing | Adapted from Mimic Productions’ policy to this preview’s actual hosting, forms and media. All contact forms link to it. |
@@ -23,3 +25,5 @@ Scope confirmed on 17 December: continue only in the Mimic Immersive headless pr
 The final follow-up also improves the contrast of the new concept-image caption. See FINAL-REVIEW.md for the complete 30-post coverage table and earlier image corrections.
 
 No live Digital Fashion edits were saved or published. The live Mimic Immersive footer was separately corrected in Wix before the scope was narrowed; that is distinct from this preview deployment.
+
+Latest media/design evidence: [MEDIA-REFRESH-REVIEW.md](MEDIA-REFRESH-REVIEW.md). Reusable release checklist: [WEBSITE-QUALITY-CHECKLIST.md](WEBSITE-QUALITY-CHECKLIST.md).

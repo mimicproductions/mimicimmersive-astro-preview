@@ -6,7 +6,8 @@
     "dev": "astro dev --host 127.0.0.1",
     "build": "astro build",
     "preview": "astro preview --host 127.0.0.1",
-    "check:seo": "python3 scripts/check-seo.py"
+    "check:seo": "python3 scripts/check-seo.py",
+    "check:media": "python3 scripts/check-media.py"
   },
   "dependencies": {
     "astro": "^7.5.1",

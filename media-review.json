@@ -1,0 +1,822 @@
+{
+  "placements": 135,
+  "images": 122,
+  "videos": 13,
+  "duplicates": [],
+  "identicalFiles": [],
+  "missingFiles": [],
+  "missingAlt": [],
+  "placementsByAsset": [
+    {
+      "page": "about/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_2e9351eab0354dd2bcf1f7b5e780de2ff000.jpg",
+      "alt": "Immersive gallery with colorful illuminated columns and digital artworks"
+    },
+    {
+      "page": "about/index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_2e9351eab0354dd2bcf1f7b5e780de2f/720p/mp4/file.mp4",
+      "alt": "Immersive gallery with colorful illuminated columns and digital artworks"
+    },
+    {
+      "page": "about/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_0fc92d1c44324aaebf1a956e92bdc8f4~mv2.png",
+      "alt": "David Bennett, founder of Mimic Productions and Mimic Immersive"
+    },
+    {
+      "page": "about/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_2f3a9ffea01e4309a07108e38dd71602f000.jpg",
+      "alt": "Photorealism is in our DNA, Mimic Immersive media"
+    },
+    {
+      "page": "about/index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_2f3a9ffea01e4309a07108e38dd71602/720p/mp4/file.mp4",
+      "alt": "Photorealism is in our DNA, Mimic Immersive media"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_bf9aa65439714d80aa059a654c6ca6b1f000.jpg",
+      "alt": "Immersive light installation from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_bf9aa65439714d80aa059a654c6ca6b1/720p/mp4/file.mp4",
+      "alt": "Immersive light installation from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/08bc45_cf56f86def4b42e29a24071f37ad28c4f001.jpg",
+      "alt": "Red-haired conversational AI avatar from Mimic Minds"
+    },
+    {
+      "page": "index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/08bc45_cf56f86def4b42e29a24071f37ad28c4/720p/mp4/file.mp4",
+      "alt": "Red-haired conversational AI avatar from Mimic Minds"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_a145059609274262aabf4e8d3c870918f000.jpg",
+      "alt": "Projection mapping, from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_a145059609274262aabf4e8d3c870918/720p/mp4/file.mp4",
+      "alt": "Projection mapping, from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_0e4111679875419e974a7bec64488fd2f000.jpg",
+      "alt": "Real-time light paintings, from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_0e4111679875419e974a7bec64488fd2/720p/mp4/file.mp4",
+      "alt": "Real-time light paintings, from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_9a2e4b9b729e4affb7fdaef6d8140dfef000.jpg",
+      "alt": "AI art, from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_9a2e4b9b729e4affb7fdaef6d8140dfe/480p/mp4/file.mp4",
+      "alt": "AI art, from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_0370d7d2be894a6b8adb40ce8e0e22e3~mv2.png",
+      "alt": "Living light portraits, from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "/concept-experience-design.png",
+      "alt": "Visitor-responsive amber and turquoise wall installation with curved scrims, original concept illustration"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "/motion/light-ribbon.jpg",
+      "alt": "Original motion study of a flowing light ribbon"
+    },
+    {
+      "page": "index.html",
+      "type": "video",
+      "asset": "/motion/light-ribbon.mp4",
+      "alt": "Original motion study of a flowing light ribbon"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "/media/xr-collaboration.jpg",
+      "alt": "Designers align a tablet-based spatial layer with a physical model, original concept illustration"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_efe769df451742e7b61bcfbcd3893124~mv2.jpg",
+      "alt": "Digital characters from Mimic Productions"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "/motion/kinetic-fins.jpg",
+      "alt": "Original motion study of rotating copper light fins"
+    },
+    {
+      "page": "index.html",
+      "type": "video",
+      "asset": "/motion/kinetic-fins.mp4",
+      "alt": "Original motion study of rotating copper light fins"
+    },
+    {
+      "page": "mimicverse/index.html",
+      "type": "img",
+      "asset": "/media/network-hero.jpg",
+      "alt": "Connected creative technology studios, original concept illustration"
+    },
+    {
+      "page": "mimicverse/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_25be4a66c22b4a3ab5f38bf99c79b41f~mv2.png",
+      "alt": "Mimic Minds Landscape.png"
+    },
+    {
+      "page": "mimicverse/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_5fcc8c884373406390874fcf9173d19f~mv2.png",
+      "alt": "Mimic XR.png"
+    },
+    {
+      "page": "mimicverse/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_a88ae00ff1114c5ab9e0bb4748b61890~mv2.png",
+      "alt": "Mimic Wellbeing.png"
+    },
+    {
+      "page": "mimicverse/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_a7600943a0bf44ee800a827a865503bc~mv2.png",
+      "alt": "Mimic Education.png"
+    },
+    {
+      "page": "mimicverse/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_eb25af0f562547ed85f32242564ac3a9~mv2.jpg",
+      "alt": "Mimic Advertising.jpg"
+    },
+    {
+      "page": "post/3d-media-production-pipeline-for-realtime-experiences-and-installations/index.html",
+      "type": "img",
+      "asset": "/motion/scene-pipeline.jpg",
+      "alt": "Original code-generated motion study: spatial layers in a real-time production pipeline"
+    },
+    {
+      "page": "post/3d-media-production-pipeline-for-realtime-experiences-and-installations/index.html",
+      "type": "video",
+      "asset": "/motion/scene-pipeline.mp4",
+      "alt": "Original motion study of layered real-time scene data"
+    },
+    {
+      "page": "post/3d-media-production-pipeline-for-realtime-experiences-and-installations/index.html",
+      "type": "img",
+      "asset": "/real-time-brief.svg",
+      "alt": "Six real-time brief decisions: experience intent, interaction, space, performance budget, system boundaries and operations"
+    },
+    {
+      "page": "post/3d-media-production-pipeline-for-realtime-experiences-and-installations/index.html",
+      "type": "img",
+      "asset": "/real-time-pipeline.svg",
+      "alt": "Installation pipeline decisions: rendering engine, scene logic, show control and display calibration"
+    },
+    {
+      "page": "post/ai-avatars-brand-activations-digital-humans/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/31da38_27c2489dc1714797966793d56bf6eee8~mv2.jpg",
+      "alt": "Digital human avatar guiding a visitor through an immersive brand experience"
+    },
+    {
+      "page": "post/ar-wayfinding-immersive-venues-exhibitions/index.html",
+      "type": "img",
+      "asset": "/ar-wayfinding-concept.png",
+      "alt": "AR navigation path displayed on a visitor\u2019s phone inside an exhibition venue, concept illustration"
+    },
+    {
+      "page": "post/designing-immersive-experiences-that-blend-storytelling-spatial-computing-and-real-time-interactio/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg",
+      "alt": "Person exploring a realistic immersive installation room"
+    },
+    {
+      "page": "post/designing-immersive-experiences-that-blend-storytelling-spatial-computing-and-real-time-interactio/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/31da38_3aeb1fe1b2e945a3a89919dcf21b9dfa~mv2.png",
+      "alt": "A spatial storytelling environment where narrative unfolds through real objects, lighting, and interactive worldbuilding."
+    },
+    {
+      "page": "post/designing-virtual-reality-experiences-that-feel-truly-immersive/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/31da38_62ce92cbdb734a63979fcb0c2924aa99~mv2.png",
+      "alt": "Virtual reality experience through a headset in an immersive environment"
+    },
+    {
+      "page": "post/designing-virtual-reality-experiences-that-feel-truly-immersive/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/31da38_1cb937eb0c6242f582c1ef9fafc04a08~mv2.png",
+      "alt": "Headset user interacting in a digital environment, concept illustration"
+    },
+    {
+      "page": "post/designing-virtual-reality-experiences-that-feel-truly-immersive/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/31da38_32b9428b1500413e96089f39b9fc7706~mv2.png",
+      "alt": "Headset user reaching toward a virtual interface, concept illustration"
+    },
+    {
+      "page": "post/holographic-experiences-for-brands-spatial-stories/index.html",
+      "type": "img",
+      "asset": "/media/holo-story.jpg",
+      "alt": "Jellyfish light sculpture in a transparent optical display, original concept illustration"
+    },
+    {
+      "page": "post/how-brands-use-interactive-avatars-to-build-immersive-customer-journeys/index.html",
+      "type": "img",
+      "asset": "/media/customer-avatar.jpg",
+      "alt": "Digital concierge helping a visitor choose a material sample, original concept illustration"
+    },
+    {
+      "page": "post/how-immersive-experiences-improve-brand-engagement/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_136f64e6516f4f5c86c8fb05fddc5325~mv2.jpeg",
+      "alt": "Audience member discovering an immersive brand experience"
+    },
+    {
+      "page": "post/how-immersive-experiences-improve-brand-engagement/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_8d5528d7a82f4e02a7f73a1e873f9ad7~mv2.jpeg",
+      "alt": "Visitor wearing a VR headset during an immersive brand experience"
+    },
+    {
+      "page": "post/how-immersive-experiences-improve-brand-engagement/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_d700b8b4f6f84c9f8b335d2e8fa15c97~mv2.jpeg",
+      "alt": "People exploring virtual reality together in an immersive experience"
+    },
+    {
+      "page": "post/how-immersive-experiences-improve-brand-engagement/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_df3b37991c9b4df9942351b149f94928~mv2.jpeg",
+      "alt": "Participant interacting with a neon-lit virtual reality environment"
+    },
+    {
+      "page": "post/how-immersive-experiences-improve-brand-engagement/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_4d60951414674020831d3d89e14b383f~mv2.jpeg",
+      "alt": "Smartphone augmented reality experience used for interactive product discovery"
+    },
+    {
+      "page": "post/how-immersive-experiences-improve-brand-engagement/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_69f3c58b79a946e1b6e369bdc4e326ab~mv2.jpeg",
+      "alt": "Participants using VR headsets at a demonstration"
+    },
+    {
+      "page": "post/how-to-design-and-build-a-remote-immersive-exhibition/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_ab1a81be77aa4062acaa82a2bb68df14~mv2.png",
+      "alt": "Headset user interacting with a virtual character, concept illustration"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_4b7619ad23724c5f935665a0befd90de~mv2.jpg",
+      "alt": "Professional mixing console used to design an immersive audio experience"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_8b5d5f91f15446518a92fcd33824129c~mv2.jpg",
+      "alt": "Sound engineer shaping an immersive audio experience on a professional mixing console"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_fc5ce1b67c2c43b7b1b4d28d0492db96~mv2.jpg",
+      "alt": "Headphones used to audition precise spatial and binaural audio cues"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_50f9d01553514920bee412a6821edff1~mv2.jpg",
+      "alt": "Recording studio prepared for composing and mixing an immersive audio journey"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_f4f3b6b514d34fe89f07ffd013c980b0~mv2.jpg",
+      "alt": "Studio microphone used to capture clean source material for spatial audio production"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_3ce6cd99fdf3408c82423a1d45181fa5~mv2.jpg",
+      "alt": "Headphone-wearing speaker recording a conversation with a microphone"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_e924a2e034db48f08cd82e124797f86f~mv2.jpg",
+      "alt": "Music production equipment, keyboards and a laptop in a studio"
+    },
+    {
+      "page": "post/immersive-audio-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_f53aaa1201164879818b907819a55d47~mv2.jpg",
+      "alt": "Studio microphone and red light used while testing an immersive audio system"
+    },
+    {
+      "page": "post/immersive-event-design-xr-brand-experiences/index.html",
+      "type": "img",
+      "asset": "/media/event-design.jpg",
+      "alt": "Responsive textile pavilion in an outdoor courtyard, original concept illustration"
+    },
+    {
+      "page": "post/immersive-experience-cost/index.html",
+      "type": "img",
+      "asset": "/media/cost-scope.svg",
+      "alt": "Four connected planning layers: content, space, systems and operation. Original scope diagram"
+    },
+    {
+      "page": "post/immersive-experience-design-brand-activations/index.html",
+      "type": "img",
+      "asset": "/media/brand-activation.jpg",
+      "alt": "Visitor activates projected waves around a product plinth, original concept illustration"
+    },
+    {
+      "page": "post/immersive-experience-design-brand-activations/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_0282b443a4bb416eac545bed44b5166e~mv2.png",
+      "alt": "Interactive digital human avatar guiding visitors in a retail or event environment"
+    },
+    {
+      "page": "post/immersive-experience-design-brand-activations/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_fbfb2e8be48048d89653a01696d23fdf~mv2.png",
+      "alt": "Guests moving through a multisensory immersive brand activation with projection and light"
+    },
+    {
+      "page": "post/immersive-experiences-trends-2026/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_eaddbb19b2c2493ca38a204d3b5e5bd0~mv2.jpg",
+      "alt": "A large-scale immersive XR environment blending digital art, light, and interactive space"
+    },
+    {
+      "page": "post/immersive-experiences-trends-2026/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_0dc3ded0e5d4444692b47a2d658fa460~mv2.png",
+      "alt": "Visitors inside an immersive projection environment, concept illustration"
+    },
+    {
+      "page": "post/immersive-experiences-trends-2026/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_60411b8921f3426985243a7d220c44e5~mv2.png",
+      "alt": "Visitor using a headset in a room-scale virtual reality experience, concept illustration"
+    },
+    {
+      "page": "post/immersive-museum-experiences-interactive-exhibition-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/31da38_c5b5371b7c924b44bb2003429a4b1df4~mv2.png",
+      "alt": "Remote immersive exhibition scene for museum and cultural storytelling"
+    },
+    {
+      "page": "post/immersive-museum-experiences-interactive-exhibition-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_fde3cf599816491281561673c84372fe~mv2.png",
+      "alt": "Team observing visitors during an exhibition test, concept illustration"
+    },
+    {
+      "page": "post/immersive-product-launch-experiences-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_65ae771278e64a118aaafeb507fb461f~mv2.png",
+      "alt": "Visitors entering a premium immersive product launch environment with projection media"
+    },
+    {
+      "page": "post/immersive-product-launch-experiences-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_c221f93a8ca44ad8a5637dbe17b3c8f8~mv2.png",
+      "alt": "Audience moving through a story-driven immersive product launch corridor with projection scenes"
+    },
+    {
+      "page": "post/immersive-product-launch-experiences-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_4e8c60fa6ac34b27ad9dfdeeb2fb993f~mv2.png",
+      "alt": "Creative team planning an immersive product launch visitor journey with a scale model"
+    },
+    {
+      "page": "post/immersive-product-launch-experiences-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_c2d24a0de37043deb9bd298a7ddf7d2c~mv2.png",
+      "alt": "XR and projection effects making product benefits tangible around a launch prototype"
+    },
+    {
+      "page": "post/immersive-product-launch-experiences-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_4be2b1d36415449e8edba0b0eef4df8e~mv2.png",
+      "alt": "Life-sized digital avatar guiding visitors through an immersive product launch"
+    },
+    {
+      "page": "post/immersive-product-launch-experiences-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_22f5464e07eb44a991d9f9d05d577937~mv2.png",
+      "alt": "Production rehearsal with motion capture and projection testing for an immersive launch"
+    },
+    {
+      "page": "post/immersive-product-launch-experiences-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_44724e273f2347be9b785f6a95efaa5a~mv2.png",
+      "alt": "Guests engaging with multiple zones inside an immersive product launch environment"
+    },
+    {
+      "page": "post/immersive-retail-experiences-guide-for-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_d6f96abacf8a4ee1ba6537bc9588f701~mv2.png",
+      "alt": "Premium immersive retail store with responsive projection surrounding shoppers and physical products"
+    },
+    {
+      "page": "post/immersive-retail-experiences-guide-for-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_8f9e951721b94db190fd7f11d686d88d~mv2.png",
+      "alt": "Shopper exploring a gesture-controlled interactive product display in a flagship store"
+    },
+    {
+      "page": "post/immersive-retail-experiences-guide-for-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_58ffa8cebfba4ce081034c01b32510f7~mv2.png",
+      "alt": "Customer using augmented reality to discover products on retail shelves"
+    },
+    {
+      "page": "post/immersive-retail-experiences-guide-for-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_4ce8ac4732ce45169ae3116e5561df2f~mv2.png",
+      "alt": "Immersive retail storytelling zone combining projected landscapes and physical merchandise"
+    },
+    {
+      "page": "post/immersive-retail-experiences-guide-for-brands/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_1988c862e1d2490b86aec7f3489d1ad4~mv2.png",
+      "alt": "Inclusive multigenerational shoppers using a low-friction interactive retail wall"
+    },
+    {
+      "page": "post/interactive-art-installation-responsive-experiences/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_5378617e271e4421b12b35f5c5ca37cf~mv2.jpg",
+      "alt": "Visitors surrounded by a colorful mirrored light installation in an immersive gallery"
+    },
+    {
+      "page": "post/interactive-art-installation-responsive-experiences/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_c9677a9c9f054a77ae0f2bc2c620a185~mv2.jpg",
+      "alt": "Projected green graphics around a physical exhibition object"
+    },
+    {
+      "page": "post/interactive-art-installation-responsive-experiences/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_d2df328b87ff4c31879b21f724e0576b~mv2.jpg",
+      "alt": "Colorful light artwork showing how spatial design shapes an interactive installation"
+    },
+    {
+      "page": "post/interactive-art-installation-responsive-experiences/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_08f7ac741fb7468eabb5cfa54bd147b5~mv2.jpg",
+      "alt": "Circular light installation demonstrating responsive illumination in a gallery space"
+    },
+    {
+      "page": "post/interactive-art-installation-responsive-experiences/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_59a9000a44ee4dccb3b50192729caa1c~mv2.jpg",
+      "alt": "Visitor viewing a glowing suspended-light artwork in an exhibition gallery"
+    },
+    {
+      "page": "post/interactive-art-installation-responsive-experiences/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_fe9692f91bc341d286a908919ff6fd1b~mv2.jpg",
+      "alt": "Audience gathered around a public blue-light installation during a cultural event"
+    },
+    {
+      "page": "post/interactive-installations-immersive-brand-experiences/index.html",
+      "type": "img",
+      "asset": "/media/installation-guide.jpg",
+      "alt": "Visitor interacting with a woven optical-fiber wall, original concept illustration"
+    },
+    {
+      "page": "post/mimic-immersive-at-the-doha-international-book-fair/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_e3651faaf66e4d16a2460e4ca1f5bc56~mv2.png",
+      "alt": "Red and plum installation alcoves with scent displays and floral arrangements at Doha International Book Fair"
+    },
+    {
+      "page": "post/mimic-immersive-at-the-doha-international-book-fair/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_ef683b46364b4d5ca5d2b0abeff050fc~mv2.webp",
+      "alt": "People browse a modern exhibition hall with a huge glowing circular bookshelf installation and Arabic signage."
+    },
+    {
+      "page": "post/mimic-immersive-at-the-doha-international-book-fair/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_f8cf3d43c19646ebba40956196a46319~mv2.png",
+      "alt": "Museum exhibit collage of arched niche displays with Arabic and English labels, floral displays, and a map table."
+    },
+    {
+      "page": "post/projection-mapping-brand-activations-responsive-immersive-spaces/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_2ddeedb82b0949459f04194280bf113df000.jpg",
+      "alt": "Projection mapping illuminates the architectural features of a building at night"
+    },
+    {
+      "page": "post/projection-mapping-brand-activations-responsive-immersive-spaces/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_e2b31dd0641f4e9bac51a055bf4fc8c2~mv2.png",
+      "alt": "Team planning installation geometry with a scale model, concept illustration"
+    },
+    {
+      "page": "post/revolutionizing-xr-with-motion-capture-technology/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_7a39596ffcab47b88a8971f58d9bfe95~mv2.png",
+      "alt": "Performers rehearsing with motion-capture markers, concept illustration"
+    },
+    {
+      "page": "post/the-evolution-of-3d-cinema-from-theaters-to-immersive-spaces/index.html",
+      "type": "img",
+      "asset": "/cinema-depth-concept.png",
+      "alt": "Original 3D cinema concept: a mechanical bird appears to emerge from the screen toward the audience"
+    },
+    {
+      "page": "post/transforming-art-through-immersive-experiences/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_6c12b591089f47ec9614a0eaf8756ec2~mv2.png",
+      "alt": "Innovative digital art installation with vibrant lights"
+    },
+    {
+      "page": "post/vr-vs-ar-vs-mr-business-guide/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_a12e03b4a9524eafa92f49112c685533~mv2.jpg",
+      "alt": "Visitor using a virtual reality headset in an immersive environment"
+    },
+    {
+      "page": "post/what-is-an-immersive-experience/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_c02f2567cc6f482095c1e6360e57da10~mv2.png",
+      "alt": "Colorful immersive experience created with digital media and spatial design"
+    },
+    {
+      "page": "post/what-is-experiential-marketing-for-events/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_fd1785ce91f54ecf8ffa9e9958bbb05a~mv2.jpeg",
+      "alt": "Visitors exploring an immersive digital art exhibition with illuminated screens"
+    },
+    {
+      "page": "post/what-is-experiential-marketing-for-events/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_2c746a6d407b42949ab66a257b8f0ad0~mv2.jpg",
+      "alt": "People walking through a blue light installation during an immersive public event"
+    },
+    {
+      "page": "post/what-is-experiential-marketing-for-events/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_788143ac71de4619be0f9e503eadd930~mv2.jpg",
+      "alt": "Visitor interacting with a responsive illuminated sculpture at an event"
+    },
+    {
+      "page": "post/what-is-experiential-marketing-for-events/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_407f35659f6f4a249cb8c29ebebff779~mv2.jpg",
+      "alt": "Visitor at an exhibition display"
+    },
+    {
+      "page": "post/what-is-experiential-marketing-for-events/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_2617f95022034434987d0bf15f8ad472~mv2.jpeg",
+      "alt": "Event attendee using a virtual reality headset during an immersive technology demonstration"
+    },
+    {
+      "page": "post/what-is-experiential-marketing-for-events/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_201d992665744b7c8bf46d3dd021b12c~mv2.jpeg",
+      "alt": "Audience participating in a brightly lit live event with a stage"
+    },
+    {
+      "page": "post/what-is-immersive-experience-design/index.html",
+      "type": "img",
+      "asset": "/media/experience-guide.jpg",
+      "alt": "Blue spatial corridors in a white gallery, original concept illustration"
+    },
+    {
+      "page": "post/what-is-immersive-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_b070f36bbb94478c89d419ea46e2d57f~mv2.jpg",
+      "alt": "Person wearing a virtual reality headset"
+    },
+    {
+      "page": "post/what-is-immersive-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_6520c99180f94ede83488c0ba756cee2~mv2.jpg",
+      "alt": "Projection-mapped portrait demonstrating immersive experience design"
+    },
+    {
+      "page": "post/what-is-immersive-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_889bf306417e46ddae1a9c610a6fb139~mv2.jpg",
+      "alt": "Creative projection mapping test using light and human expression"
+    },
+    {
+      "page": "post/what-is-immersive-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_99d853c46a7a49d28334b17e5863eb90~mv2.jpg",
+      "alt": "Person wearing a virtual reality headset with an overlaid wireframe graphic"
+    },
+    {
+      "page": "post/what-is-immersive-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_f180441bc60143d7b163276c8ec6c053~mv2.jpg",
+      "alt": "Visitors at an outdoor light and projection event"
+    },
+    {
+      "page": "post/what-is-immersive-experience-design/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_d15a2ddd29a34854b9374fccdecf93c8~mv2.jpg",
+      "alt": "Red illuminated corridor illustrating spatial experience design"
+    },
+    {
+      "page": "post/what-is-immersive-technology/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_7c6306832272443d857db6337a07c3e3~mv2.jpg",
+      "alt": "Visitor inside a colorful immersive digital art installation"
+    },
+    {
+      "page": "post/what-is-immersive-technology/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_9a1cb96a45544c1698a855b1e9e5f825~mv2.jpg",
+      "alt": "Person exploring virtual reality as an example of immersive technology"
+    },
+    {
+      "page": "post/what-is-immersive-technology/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_3786fc4762fd4836a4ef6f9e2ebfaaed~mv2.jpg",
+      "alt": "Smartphone augmented reality blending digital content with the physical world"
+    },
+    {
+      "page": "post/what-is-immersive-technology/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_f29af0bc59044638abaa20bcc7009a8a~mv2.jpg",
+      "alt": "Visitors engaging with a colorful immersive digital art exhibition"
+    },
+    {
+      "page": "post/what-is-projection-mapping/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_0c9dfb8a135b49fa8866c1ae6834a621~mv2.jpg",
+      "alt": "Immersive projected tunnel used as the cover for a projection mapping guide"
+    },
+    {
+      "page": "post/what-is-projection-mapping/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_fecfa195c666405db4358344a7c8b457~mv2.png",
+      "alt": "Visitors inside a room surrounded by projected digital imagery, concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_fc2a5704a22b48009973ddac5a369393f000.jpg",
+      "alt": "XR art concept from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "services/index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_fc2a5704a22b48009973ddac5a369393/720p/mp4/file.mp4",
+      "alt": "XR art concept from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "/concept-interactive-floor.png",
+      "alt": "Four visitors create ribbons of projected light through their steps, original concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_8b3674335a474d4d8ed5b7a634bf98d3~mv2.jpg",
+      "alt": "Digital avatar in an immersive display concept"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "/media/service-events.jpg",
+      "alt": "Copper textile canopy in a daylight event atrium, original concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "/concept-digital-mirror.png",
+      "alt": "A visitor raises her hand to a matching glass-like digital avatar, original concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "/media/light-painting.jpg",
+      "alt": "Visitor using a tracked wand to paint a projected brushstroke, original concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "/concept-holographic-display.png",
+      "alt": "Floating botanical light sculpture inside a transparent display, original concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_5e0c7577a3494229bc5a0b6ccbb2ee1e~mv2.png",
+      "alt": "Building facade transformed with projected architectural imagery, concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_9ac51f2d63a24c90b324f2dedc670096~mv2.png",
+      "alt": "Visitors facing illuminated human silhouettes on a responsive installation wall, concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "/media/light-portrait.jpg",
+      "alt": "Diffraction portrait on a translucent resin panel, original concept illustration"
+    },
+    {
+      "page": "services/index.html",
+      "type": "img",
+      "asset": "/media/ai-art.jpg",
+      "alt": "Algorithmic contour sculpture in an exhibition space, original concept illustration"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "img",
+      "asset": "/motion/signal-field.jpg",
+      "alt": "Original motion study of a spatial signal field"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "video",
+      "asset": "/motion/signal-field.mp4",
+      "alt": "Original motion study of a spatial signal field"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_f6d5b4f69c604aaf97868f57c0e2eaca~mv2.png",
+      "alt": "IMMERSIVE ART concept from Mimic Immersive\u2019s existing media"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_29488d021b714f9f830c632d41c5808c~mv2.png",
+      "alt": "Visitor wearing a mixed-reality headset"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "img",
+      "asset": "/tech-projection-map.svg",
+      "alt": "Diagram showing projected light aligned with an architectural surface"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_8957bb56fd6c4d86b74ad8b9a386a7cd~mv2.png",
+      "alt": "Multi-camera photogrammetry rig for full-body 3D scanning"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/c0d39c_fbacee9412ec4921911fc8c21be11530f000.jpg",
+      "alt": "MOTION CAPTURE, Mimic Immersive media"
+    },
+    {
+      "page": "tech/index.html",
+      "type": "video",
+      "asset": "https://video.wixstatic.com/video/c0d39c_fbacee9412ec4921911fc8c21be11530/720p/mp4/file.mp4",
+      "alt": "MOTION CAPTURE, Mimic Immersive media"
+    }
+  ],
+  "brandingException": "Shared site branding and partner logos only. Article teasers use text, not reused cover images."
+}

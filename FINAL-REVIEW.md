@@ -1,3 +1,5 @@
+Current media/design follow-up: see [MEDIA-REFRESH-REVIEW.md](MEDIA-REFRESH-REVIEW.md). Its placement counts and media ownership supersede the earlier imagery pass below.
+
 # Final preview review: 17 December 2026
 
 Reviewed 44 content routes (8 main pages, 30 blog posts and 6 category pages), plus the 404 page. Every content route was opened on desktop and mobile. Reviewed all 30 journal covers, 116 distinct inline source assets, and main-page media against their headings and surrounding text.
