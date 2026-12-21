@@ -1,10 +1,8 @@
 ---
-import { pageFor, route, blog, mimicMindsAvatar, groups } from '../data/site';
+import { pageFor, route, mimicMindsAvatar, groups } from '../data/site';
 import Media from './Media.astro';
-import PostCard from './PostCard.astro';
 import Contact from './Contact.astro';
 import StudioStory from './StudioStory.astro';
-import BrandDirectory from './BrandDirectory.astro';
 const p=pageFor(''), services=pageFor('services'), tech=pageFor('tech');
 const films=[
   {title:'Interactive avatars',image:mimicMindsAvatar.image,video:mimicMindsAvatar.video,description:'Conversational digital characters that respond to visitors.',path:'interactive-avatars'},
@@ -17,7 +15,7 @@ const films=[
 <section class="home-hero film-hero">
   <Media image={p.images[2]} video={p.videos[1]} alt="Immersive light installation from Mimic Immersive’s existing media" eager />
   <div class="hero-shade"></div>
-  <div class="hero-copy"><span class="eyebrow hero-kicker">Mimic Immersive / Art meets interaction</span><h1>Spaces that <br/><em>respond to you.</em></h1><p class="hero-description">Immersive art, interactive installations and XR experiences. Designed to bring people into the story.</p><div class="hero-bottom"><a href="#experiences" class="hero-explore">Explore our work <span aria-hidden="true">↗</span></a></div></div><div class="hero-footline"><span>Digital imagination. Physical presence.</span><a href="#about-our-work">Step inside <span aria-hidden="true">↓</span></a></div>
+  <div class="hero-copy"><span class="eyebrow hero-kicker">Mimic Immersive / Art meets interaction</span><h1>Spaces that <br/><em>respond to you.</em></h1><p class="hero-description">Immersive art, interactive installations and XR experiences. Designed to bring people into the story.</p><div class="hero-bottom"><a href="#experiences" class="hero-explore text-link">Explore our work </a></div></div><div class="hero-footline"><span>Digital imagination. Physical presence.</span><a href="#about-our-work">Step inside </a></div>
 </section>
 
 <section class="studio-intro"><p>{p.blocks[1].text}</p><a class="text-link" href={route('about')}>About the studio</a></section>
@@ -26,8 +24,6 @@ const films=[
 </section>
 <section class="home-services section-pad"><div class="section-heading"><h2>Explore our services</h2><a class="text-link" href={route('services')}>All services</a></div><nav class="service-index" aria-label="Services overview">{groups(services).map((s,i)=><a href={route('services#'+s.id)}><span>{String(i+1).padStart(2,'0')}</span><span>{s.title}</span></a>)}</nav></section>
 <StudioStory />
-<BrandDirectory compact />
-<section class="studio-archive section-pad"><div class="archive-heading"><h2>From the studio</h2><a class="text-link" href={route('blog')}>Journal</a></div><div class="post-grid">{blog.slice(0,3).map(post=><PostCard post={post} />)}</div></section>
 <Contact cinematic />
 
 <script>

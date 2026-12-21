@@ -1,3 +1,7 @@
+Owner follow-up: the homepage journal teaser (“From the studio”) has also been removed. The Journal page remains available through main navigation.
+
+Owner follow-up: removed the Mimicverse brand directory from the homepage. The complete 27-brand directory is on the Mimicverse page. Decorative arrows have been removed from buttons, brand links and article links throughout the preview.
+
 # Homepage scenes and complete brand directory
 
 The homepage now opens with a full-screen film, a two-line headline, supporting copy, an exploration link and a quiet scroll cue. The experience gallery uses edge-to-edge horizontal media instead of inset square tiles.

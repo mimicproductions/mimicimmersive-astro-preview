@@ -9,3 +9,5 @@ Run the built-output media audit with `npm run check:media`. It fails on repeate
 Check image subjects visually against their exact sections, then inspect complete desktop/mobile layouts. Passing image loading or build checks alone does not prove visual quality. Keep generated concepts and code-generated motion studies identified in descriptive alternative text and source documentation. The owner requested removal of small visible generation captions. Preserve real project photographs and existing article paragraphs.
 
 Prefer local previews for browser checks. Install request blocking before navigation and block service workers. Verify with network evidence, preserve production tracking, and never send test leads as routine QA.
+
+The owner requested plain text buttons and links without decorative arrow icons. Do not reintroduce diagonal or scroll arrows inside links, including brand and article teaser links.
