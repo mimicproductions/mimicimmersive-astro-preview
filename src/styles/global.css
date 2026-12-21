@@ -188,3 +188,5 @@ body:has(.services-hero) main,body:has(.page-hero) main{padding-top:0}
 .footer-links>a{min-height:44px;display:inline-flex;align-items:center}.footer-links>a:last-child{overflow-wrap:anywhere}
 .footer-bottom{font-size:12px;line-height:1.7;flex-wrap:wrap}.footer-bottom>div{flex-wrap:wrap;gap:8px 24px}.footer-bottom a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:800px){.footer-invitation{align-items:flex-start;flex-direction:column;gap:24px}.footer-top{grid-template-columns:1fr;gap:28px}.footer-logo img{width:190px;height:auto}.footer-top>p,.footer-top>div{font-size:14px;max-width:100%}.footer-links{gap:4px 24px;font-size:14px}.footer-links>a:last-child{margin-left:0;flex-basis:100%;font-size:14px}.footer-bottom{font-size:12px;gap:8px;flex-direction:column}.footer-bottom>div{font-size:12px;max-width:100%;gap:4px 22px}.footer-bottom>a:last-child{margin:0;align-self:flex-start}}
+/* Long policy URLs must wrap on narrow phones. */
+.legal-page{overflow-wrap:anywhere;min-width:0}
