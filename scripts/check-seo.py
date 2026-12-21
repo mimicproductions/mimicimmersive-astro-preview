@@ -46,6 +46,31 @@ for slug,original in pages.items():
             if len(plain)>50 and html.unescape(plain) not in html.unescape(re.sub('<[^>]*>','',source)):
                 errors.append(f'Article paragraph missing: /{slug}');break
 
+# Validate source quality as well as faithful rendering.
+titles={}; descriptions={}
+for slug, original in pages.items():
+    metas={m.get('property',m.get('name')):m.get('content','') for m in original['metas']}
+    for label, value, seen in [('title',original['title'],titles),('description',metas.get('description',''),descriptions)]:
+        if not value.strip():errors.append(f'Missing {label}: /{slug}')
+        elif value in seen:errors.append(f'Duplicate {label}: /{slug} and /{seen[value]}')
+        else:seen[value]=slug
+    if 'Mimic Minds' in metas.get('twitter:title',''):errors.append(f'Wrong Twitter brand: /{slug}')
+    if metas.get('og:image')!=metas.get('twitter:image'):errors.append(f'Social images disagree: /{slug}')
+    if metas.get('og:image','').split('?')[0].endswith('.svg'):errors.append(f'SVG social image: /{slug}')
+    if slug.startswith('post/'):
+        for node in original['jsonld']:
+            if node.get('@type') in ['BlogPosting','Article']:
+                img=node.get('image');img=img[0] if isinstance(img,list) else img
+                url=img.get('url',img.get('contentUrl','')) if isinstance(img,dict) else img
+                identity=lambda u: re.sub(r'/v1/.*','',u or '')
+                if identity(url)!=identity(metas.get('og:image')):errors.append(f'Article/social image mismatch: /{slug}')
+for slug in ['', 'services']:
+    if 'mimicminds.com' in json.dumps(pages[slug]['jsonld']):errors.append(f'Wrong structured-data brand: /{slug}')
+website_nodes=[n for n in pages['']['jsonld'] if n.get('@type')=='WebSite']
+if len(website_nodes)!=1:errors.append('Homepage must define exactly one WebSite')
+brand_list=next(n for n in pages['mimicverse']['jsonld'] if n.get('@type')=='ItemList')
+if brand_list['numberOfItems']!=27 or len(brand_list['itemListElement'])!=27:errors.append('Mimicverse schema must list all 27 brands')
+
 result={'routesChecked':checked,'articleCount':sum(p.startswith('post/') for p in pages),'categoryCount':sum(p.startswith('blog/categories/') for p in pages),'errors':errors,'passed':not errors}
 (ROOT/'seo-check-results.json').write_text(json.dumps(result,indent=2))
 print(json.dumps(result,indent=2))

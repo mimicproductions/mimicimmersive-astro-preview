@@ -86,7 +86,7 @@
       },
       {
         "name": "twitter:title",
-        "content": "Conversational AI | Mimic Minds."
+        "content": "XR Technology Solutions | Mimic Immersive"
       }
     ],
     "canonical": "https://www.mimicimmersive.com/tech",
@@ -604,66 +604,11 @@
       },
       {
         "name": "twitter:title",
-        "content": "Conversational AI | Mimic Minds."
+        "content": "Interactive Installation Services | Mimic Immersive"
       }
     ],
     "canonical": "https://www.mimicimmersive.com/services",
     "jsonld": [
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Organization",
-            "@id": "https://www.mimicminds.com/#organization",
-            "name": "Mimic Minds",
-            "url": "https://www.mimicminds.com/",
-            "logo": "https://static.wixstatic.com/media/c0d39c_6388528683e042b4a7ddd3d94b4f0b0b~mv2.png/v1/crop/x_69,y_178,w_366,h_142/fill/w_378,h_146,al_c,lg_1,q_85,enc_avif,quality_auto/mimicmindslogo.png",
-            "description": "Mimic Minds specializes in AI-driven conversational avatars, digital humans, and virtual assistants for businesses in customer service, marketing, and entertainment.",
-            "sameAs": [
-              "https://www.linkedin.com/company/mimicminds",
-              "https://www.twitter.com/mimicminds",
-              "https://www.instagram.com/mimicminds"
-            ],
-            "contactPoint": {
-              "@type": "ContactPoint",
-              "telephone": "+49(0)30 466 05 444",
-              "contactType": "customer support",
-              "email": "info@mimicminds.com"
-            }
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://www.mimicminds.com/#website",
-            "name": "Mimic Minds",
-            "url": "https://www.mimicminds.com/",
-            "potentialAction": {
-              "@type": "SearchAction",
-              "target": "https://www.mimicminds.com/search?q={search_term_string}",
-              "query-input": "required name=search_term_string"
-            }
-          },
-          {
-            "@type": "Service",
-            "@id": "https://www.mimicminds.com/#service",
-            "name": "AI Conversational Avatars & Virtual Assistants",
-            "provider": {
-              "@type": "Organization",
-              "name": "Mimic Minds",
-              "url": "https://www.mimicminds.com/"
-            },
-            "serviceType": "Conversational AI, AI Chatbots, Digital Humans",
-            "areaServed": "Global",
-            "description": "Mimic Minds provides AI-driven conversational avatars and virtual assistants for businesses in customer support, marketing, HR, and entertainment.",
-            "offers": {
-              "@type": "Offer",
-              "price": "Custom",
-              "priceCurrency": "USD",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.mimicminds.com/services"
-            }
-          }
-        ]
-      },
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
@@ -1815,46 +1760,11 @@
       },
       {
         "name": "twitter:title",
-        "content": "Mimic Minds | Intelligent chatbot solutions."
+        "content": "Immersive Experience Design | Mimic Immersive"
       }
     ],
     "canonical": "https://www.mimicimmersive.com",
     "jsonld": [
-      {
-        "@context": "https://schema.org/",
-        "@type": "WebSite",
-        "url": "https://www.mimicimmersive.com/",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://www.mimicimmersive.com/search?q={search_term}"
-          },
-          "query-input": "required name=search_term"
-        }
-      },
-      {
-        "@context": "https://schema.org/",
-        "@type": "LocalBusiness",
-        "name": "Mimic Minds",
-        "url": "https://www.mimicimmersive.com",
-        "image": "https://static.wixstatic.com/media/c0d39c_b4e4a81c8c394979b9c061bdd4f8f376~mv2.png",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "DE",
-          "addressLocality": "Potsdam",
-          "addressRegion": "Brandenburg",
-          "postalCode": "14482",
-          "streetAddress": "August-Bebel-Str. 26"
-        },
-        "telephone": "+493046605444"
-      },
-      {
-        "@context": "https://schema.org/",
-        "@type": "WebSite",
-        "name": "Mimic Immersive",
-        "url": "https://www.mimicimmersive.com"
-      },
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
@@ -1956,6 +1866,41 @@
             }
           ]
         }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.mimicimmersive.com/#organization",
+        "name": "Mimic Immersive",
+        "url": "https://www.mimicimmersive.com/",
+        "description": "Mimic Immersive is a Potsdam studio creating interactive XR experiences, immersive art, AI avatars, VR, AR and MR for events, exhibitions and storytelling.",
+        "email": "info@mimicimmersive.com",
+        "telephone": "+49-30-466-05-444",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "August-Bebel-Str. 26",
+          "addressLocality": "Potsdam",
+          "postalCode": "14482",
+          "addressCountry": "DE",
+          "addressRegion": "Brandenburg"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Mimic Productions",
+          "url": "https://www.mimicproductions.com/"
+        },
+        "knowsAbout": [
+          "Extended Reality",
+          "Virtual Reality",
+          "Augmented Reality",
+          "Mixed Reality",
+          "Interactive Installations",
+          "AI Avatars",
+          "Immersive Art",
+          "Projection Mapping",
+          "Motion Capture",
+          "3D Scanning"
+        ]
       }
     ],
     "blocks": [
@@ -2681,7 +2626,7 @@
         "@id": "https://www.mimicimmersive.com/mimicverse#brand-ecosystem",
         "name": "Mimicverse Brands",
         "description": "A connected ecosystem of Mimic brands applying digital humans, 3D, AI, motion capture and immersive technology to different audience experiences.",
-        "numberOfItems": 6,
+        "numberOfItems": 27,
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "itemListElement": [
           {
@@ -2690,8 +2635,8 @@
             "item": {
               "@type": "Organization",
               "name": "Mimic Productions",
-              "url": "https://www.mimicproductions.com/",
-              "description": "A studio specialising in digital humans, 3D scanning, facial performance capture and real-time character production."
+              "description": "Character creation, 3D scanning, performance capture and animation.",
+              "url": "https://www.mimicproductions.com/"
             }
           },
           {
@@ -2700,8 +2645,8 @@
             "item": {
               "@type": "Organization",
               "name": "Mimic Minds",
-              "url": "https://www.mimicminds.com/",
-              "description": "A conversational AI avatar platform for interactive hosts, guides, brand ambassadors and digital characters."
+              "description": "Expressive digital characters for natural, real-time conversations.",
+              "url": "https://www.mimicminds.com/"
             }
           },
           {
@@ -2709,9 +2654,9 @@
             "position": 3,
             "item": {
               "@type": "Organization",
-              "name": "Mimic XR",
-              "url": "https://www.mimicxr.com/",
-              "description": "A studio for virtual, augmented and mixed-reality experiences, including exhibitions, simulations and spatial storytelling."
+              "name": "Mimic Immersive",
+              "description": "Immersive art, responsive installations and spatial storytelling.",
+              "url": "https://www.mimicimmersive.com/"
             }
           },
           {
@@ -2719,9 +2664,9 @@
             "position": 4,
             "item": {
               "@type": "Organization",
-              "name": "Mimic Wellbeing",
-              "url": "https://www.mimicwellbeing.com/",
-              "description": "A brand creating human-centred digital wellbeing experiences for mindfulness, movement and reflection."
+              "name": "Mimic XR",
+              "description": "Spatial experiences for brands, learning and entertainment.",
+              "url": "https://www.mimicxr.com/"
             }
           },
           {
@@ -2729,9 +2674,9 @@
             "position": 5,
             "item": {
               "@type": "Organization",
-              "name": "Mimic Education",
-              "url": "https://www.mimiceducation.com/",
-              "description": "A brand using digital characters, interactive simulation and immersive storytelling for learning experiences."
+              "name": "Mimic Health XR",
+              "description": "Immersive tools for healthcare education and patient communication.",
+              "url": "https://www.mimichealthxr.com/"
             }
           },
           {
@@ -2739,9 +2684,218 @@
             "position": 6,
             "item": {
               "@type": "Organization",
+              "name": "Mimic Wellbeing",
+              "description": "Avatar-led guidance and immersive spaces for everyday wellbeing.",
+              "url": "https://www.mimicwellbeing.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Education",
+              "description": "Digital characters, virtual tutors and scenario-based learning.",
+              "url": "https://www.mimiceducation.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Business",
+              "description": "Interactive tools for training, onboarding and product communication.",
+              "url": "https://info911052.wixsite.com/website-1"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic VFX",
+              "description": "Cinematic CG, character performances and visual effects for screen.",
+              "url": "https://www.mimicvfx.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Gaming",
+              "description": "Digital characters, motion capture and assets for playable worlds.",
+              "url": "https://www.mimicgaming.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Creatures",
+              "description": "Creature design, modelling, rigging and animation.",
+              "url": "https://www.mimiccreatures.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Cartoon",
+              "description": "Expressive characters and animated worlds for stories and brands.",
+              "url": "https://www.mimiccartoon.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Music Videos",
+              "description": "Animation, digital doubles and VFX built around music and performance.",
+              "url": "https://www.mimicmusicvideos.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Digital Fashion",
+              "description": "3D fashion, virtual models and visual worlds for fashion campaigns.",
+              "url": "https://www.mimicdigitalfashion.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Influencer",
+              "description": "Original digital talent for campaigns and character-led storytelling.",
+              "url": "https://www.mimicinfluencer.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "item": {
+              "@type": "Organization",
               "name": "Mimic Advertising",
-              "url": "https://www.mimicadvertising.com/",
-              "description": "A brand creating interactive campaigns through digital ambassadors, 3D content, AI personalisation and immersive activations."
+              "description": "Character-led campaigns, 3D content and interactive brand activations.",
+              "url": "https://www.mimicadvertising.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Marketing",
+              "description": "Website design, AI content and performance marketing.",
+              "url": "https://www.mimicmarketingagency.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Retail",
+              "description": "Digital experiences for shops, products and customer journeys.",
+              "url": "https://www.mimicretail.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Industrial XR",
+              "description": "Immersive technology for industrial learning and simulation.",
+              "url": "https://www.mimicindustrialxr.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Mobility",
+              "description": "Digital characters and immersive experiences for mobility.",
+              "url": "https://www.mimicmobility.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Sports",
+              "description": "Digital athletes and character production for sport.",
+              "url": "https://www.mimicsports.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Software",
+              "description": "AI-powered software, intelligent platforms and digital systems.",
+              "url": "https://www.mimicsoftware.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic AI Labs",
+              "description": "Experiments in generative AI, intelligent characters and creative workflows.",
+              "url": "https://www.mimicailabs.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Androids",
+              "description": "Expressive characters for physical robots, kiosks and public spaces.",
+              "url": "https://www.mimicandroids.com/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Robotic",
+              "description": "AI humanoid robots and expressive robotic interfaces.",
+              "url": "https://info911052.wixstudio.com/website-7"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic Science",
+              "description": "Virtual experiences for scientific research and learning.",
+              "url": "https://info911052.wixstudio.com/mimicscience"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "item": {
+              "@type": "Organization",
+              "name": "Mimic NFT",
+              "description": "Collectible characters, digital assets and character-led worlds."
             }
           }
         ]
@@ -2944,7 +3098,7 @@
   {
     "slug": "about",
     "url": "https://www.mimicimmersive.com/about",
-    "title": "Immersive Experience Studio Berlin | Mimic Immersive",
+    "title": "Immersive Experience Studio Potsdam | Mimic Immersive",
     "metas": [
       {
         "name": "skype_toolbar",
@@ -2968,15 +3122,15 @@
       },
       {
         "name": "description",
-        "content": "Meet Mimic Immersive, the Berlin studio creating interactive XR art, installations and audience experiences, powered by Mimic Productions."
+        "content": "Meet Mimic Immersive, the Potsdam studio creating interactive XR art, installations and audience experiences, powered by Mimic Productions."
       },
       {
         "property": "og:title",
-        "content": "Immersive Experience Studio Berlin | Mimic Immersive"
+        "content": "Immersive Experience Studio Potsdam | Mimic Immersive"
       },
       {
         "property": "og:description",
-        "content": "Meet Mimic Immersive, the Berlin studio creating interactive XR art, installations and audience experiences, powered by Mimic Productions."
+        "content": "Meet Mimic Immersive, the Potsdam studio creating interactive XR art, installations and audience experiences, powered by Mimic Productions."
       },
       {
         "property": "og:image",
@@ -3020,11 +3174,11 @@
       },
       {
         "name": "twitter:title",
-        "content": "Immersive Experience Studio Berlin | Mimic Immersive"
+        "content": "Immersive Experience Studio Potsdam | Mimic Immersive"
       },
       {
         "name": "twitter:description",
-        "content": "Meet Mimic Immersive, the Berlin studio creating interactive XR art, installations and audience experiences, powered by Mimic Productions."
+        "content": "Meet Mimic Immersive, the Potsdam studio creating interactive XR art, installations and audience experiences, powered by Mimic Productions."
       },
       {
         "name": "twitter:image",
@@ -3038,8 +3192,8 @@
         "@type": "AboutPage",
         "@id": "https://www.mimicimmersive.com/about#webpage",
         "url": "https://www.mimicimmersive.com/about",
-        "name": "About Mimic Immersive | Immersive Experience Studio Berlin",
-        "description": "Learn about Mimic Immersive, a Berlin studio creating interactive XR experiences, AI avatars, VR, AR, MR and immersive technology for art, events and storytelling.",
+        "name": "About Mimic Immersive | Immersive Experience Studio Potsdam",
+        "description": "Learn about Mimic Immersive, a Potsdam studio creating interactive XR experiences, AI avatars, VR, AR, MR and immersive technology for art, events and storytelling.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://www.mimicimmersive.com/#website"
@@ -3079,7 +3233,7 @@
         "@id": "https://www.mimicimmersive.com/#organization",
         "name": "Mimic Immersive",
         "url": "https://www.mimicimmersive.com/",
-        "description": "Mimic Immersive is a Berlin studio creating interactive XR experiences, immersive art, AI avatars, VR, AR and MR for events, exhibitions and storytelling.",
+        "description": "Mimic Immersive is a Potsdam studio creating interactive XR experiences, immersive art, AI avatars, VR, AR and MR for events, exhibitions and storytelling.",
         "email": "info@mimicimmersive.com",
         "telephone": "+49-30-466-05-444",
         "address": {
@@ -6793,11 +6947,11 @@
       },
       {
         "property": "og:image:width",
-        "content": "2500"
+        "content": "1672"
       },
       {
         "property": "og:image:height",
-        "content": "1263"
+        "content": "941"
       },
       {
         "property": "og:url",
@@ -6870,8 +7024,8 @@
         "image": {
           "@type": "ImageObject",
           "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/cinema-depth-concept.png",
-          "width": "2000",
-          "height": "1011"
+          "width": 1672,
+          "height": 941
         },
         "publisher": {
           "@type": "Organization",
@@ -11369,7 +11523,12 @@
         },
         "description": "Learn what immersive experience design involves, how formats differ and which visitor, venue, access and production questions belong in the brief.",
         "url": "https://www.mimicimmersive.com/post/what-is-immersive-experience-design",
-        "image": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/experience-guide.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/experience-guide.jpg",
+          "width": 1672,
+          "height": 941
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Mimic Immersive",
@@ -12302,7 +12461,12 @@
         },
         "description": "Plan holographic experiences for events, exhibitions, and launches with XR, digital humans, spatial storytelling, KPIs, and responsible AI.",
         "url": "https://www.mimicimmersive.com/post/holographic-experiences-for-brands-spatial-stories",
-        "image": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/holo-story.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/holo-story.jpg",
+          "width": 1672,
+          "height": 941
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Mimic Immersive",
@@ -14853,11 +15017,11 @@
       },
       {
         "property": "og:image:width",
-        "content": "1344"
+        "content": "1672"
       },
       {
         "property": "og:image:height",
-        "content": "768"
+        "content": "941"
       },
       {
         "property": "og:url",
@@ -14930,8 +15094,8 @@
         "image": {
           "@type": "ImageObject",
           "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/ar-wayfinding-concept.png",
-          "width": "1344",
-          "height": "768"
+          "width": 1672,
+          "height": 941
         },
         "publisher": {
           "@type": "Organization",
@@ -16461,7 +16625,12 @@
         },
         "description": "Learn how immersive experience design turns events, exhibitions, and retail spaces into memorable XR brand activations with story and interaction.",
         "url": "https://www.mimicimmersive.com/post/immersive-experience-design-brand-activations",
-        "image": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/brand-activation.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/brand-activation.jpg",
+          "width": 1672,
+          "height": 941
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Mimic Immersive",
@@ -17182,15 +17351,15 @@
       },
       {
         "property": "og:image",
-        "content": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/cost-scope.svg"
+        "content": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/cost-scope-social.jpg"
       },
       {
         "property": "og:image:width",
-        "content": "490"
+        "content": "1200"
       },
       {
         "property": "og:image:height",
-        "content": "294"
+        "content": "630"
       },
       {
         "property": "og:url",
@@ -17238,7 +17407,7 @@
       },
       {
         "name": "twitter:image",
-        "content": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/cost-scope.svg"
+        "content": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/cost-scope-social.jpg"
       }
     ],
     "canonical": "https://www.mimicimmersive.com/post/immersive-experience-cost",
@@ -17262,9 +17431,9 @@
         "url": "https://www.mimicimmersive.com/post/immersive-experience-cost",
         "image": {
           "@type": "ImageObject",
-          "url": "https://static.wixstatic.com/media/2471da_5013d4ea24e44a2d949ce1e700a3aafe~mv2.jpg/v1/fill/w_490,h_294,al_c,q_80/2471da_5013d4ea24e44a2d949ce1e700a3aafe~mv2.jpg",
-          "width": "490",
-          "height": "294"
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/cost-scope-social.jpg",
+          "width": 1200,
+          "height": 630
         },
         "publisher": {
           "@type": "Organization",
@@ -21380,7 +21549,12 @@
         },
         "description": "Plan interactive installations around what visitors do, with clear content, technical requirements, venue checks and a defined measure of success.",
         "url": "https://www.mimicimmersive.com/post/interactive-installations-immersive-brand-experiences",
-        "image": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/installation-guide.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/installation-guide.jpg",
+          "width": 1672,
+          "height": 941
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Mimic Immersive",
@@ -25452,7 +25626,12 @@
         },
         "description": "Plan an immersive event with a clear visitor journey, suitable XR formats, accessible alternatives and a realistic production and operating brief.",
         "url": "https://www.mimicimmersive.com/post/immersive-event-design-xr-brand-experiences",
-        "image": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/event-design.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/event-design.jpg",
+          "width": 1672,
+          "height": 941
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Mimic Immersive",
@@ -26623,15 +26802,15 @@
       },
       {
         "property": "og:image",
-        "content": "https://static.wixstatic.com/media/31da38_4c112efb1a15401181e04407cc2b89ff~mv2.png/v1/fill/w_1408,h_768,al_c/31da38_4c112efb1a15401181e04407cc2b89ff~mv2.png"
+        "content": "https://static.wixstatic.com/media/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg/v1/fill/w_1200,h_630,al_c,q_85/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg"
       },
       {
         "property": "og:image:width",
-        "content": "1408"
+        "content": "1200"
       },
       {
         "property": "og:image:height",
-        "content": "768"
+        "content": "630"
       },
       {
         "property": "og:url",
@@ -26679,7 +26858,7 @@
       },
       {
         "name": "twitter:image",
-        "content": "https://static.wixstatic.com/media/31da38_4c112efb1a15401181e04407cc2b89ff~mv2.png/v1/fill/w_1408,h_768,al_c/31da38_4c112efb1a15401181e04407cc2b89ff~mv2.png"
+        "content": "https://static.wixstatic.com/media/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg/v1/fill/w_1200,h_630,al_c,q_85/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg"
       }
     ],
     "canonical": "https://www.mimicimmersive.com/post/designing-immersive-experiences-that-blend-storytelling-spatial-computing-and-real-time-interactio",
@@ -26703,9 +26882,9 @@
         "url": "https://www.mimicimmersive.com/post/designing-immersive-experiences-that-blend-storytelling-spatial-computing-and-real-time-interactio",
         "image": {
           "@type": "ImageObject",
-          "url": "https://static.wixstatic.com/media/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg/v1/fill/w_1024,h_1024,al_c,q_85/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg",
-          "width": "1024",
-          "height": "1024"
+          "url": "https://static.wixstatic.com/media/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg/v1/fill/w_1200,h_630,al_c,q_85/31da38_b5952c6039b24fd19187705874aa0601~mv2.jpg",
+          "width": 1200,
+          "height": 630
         },
         "publisher": {
           "@type": "Organization",
@@ -29233,11 +29412,11 @@
       },
       {
         "property": "og:image:width",
-        "content": "1024"
+        "content": "1672"
       },
       {
         "property": "og:image:height",
-        "content": "1024"
+        "content": "941"
       },
       {
         "property": "og:url",
@@ -29307,7 +29486,12 @@
         },
         "description": "Learn how brands use interactive avatars to enhance customer journeys through immersion, storytelling, AI driven interaction, and spatial guidance.",
         "url": "https://www.mimicimmersive.com/post/how-brands-use-interactive-avatars-to-build-immersive-customer-journeys",
-        "image": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/customer-avatar.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/media/customer-avatar.jpg",
+          "width": 1672,
+          "height": 941
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Mimic Immersive",
@@ -30904,11 +31088,11 @@
       },
       {
         "property": "og:image:width",
-        "content": "2500"
+        "content": "960"
       },
       {
         "property": "og:image:height",
-        "content": "1866"
+        "content": "540"
       },
       {
         "property": "og:url",
@@ -30978,7 +31162,12 @@
         },
         "description": "Build a 3D media pipeline for real time installations. Learn asset, engine, and show control workflows that stay stable in public spaces.",
         "url": "https://www.mimicimmersive.com/post/3d-media-production-pipeline-for-realtime-experiences-and-installations",
-        "image": "https://mimicproductions.github.io/mimicimmersive-astro-preview/motion/scene-pipeline.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://mimicproductions.github.io/mimicimmersive-astro-preview/motion/scene-pipeline.jpg",
+          "width": 960,
+          "height": 540
+        },
         "publisher": {
           "@type": "Organization",
           "name": "Mimic Immersive",
@@ -32719,7 +32908,7 @@
   {
     "slug": "blog/categories/immersive-experience",
     "url": "https://www.mimicimmersive.com/blog/categories/immersive-experience",
-    "title": "Immersive Experience Design | Mimic Immersive",
+    "title": "Immersive Experience Design Articles | Mimic Immersive",
     "metas": [
       {
         "name": "skype_toolbar",
@@ -32751,7 +32940,7 @@
       },
       {
         "property": "og:title",
-        "content": "Immersive Experience Design | Mimic Immersive"
+        "content": "Immersive Experience Design Articles | Mimic Immersive"
       },
       {
         "property": "og:description",
@@ -32783,7 +32972,7 @@
       },
       {
         "name": "twitter:title",
-        "content": "Immersive Experience Design | Mimic Immersive"
+        "content": "Immersive Experience Design Articles | Mimic Immersive"
       },
       {
         "name": "twitter:description",
@@ -32863,7 +33052,7 @@
         "@type": "CollectionPage",
         "@id": "https://www.mimicimmersive.com/blog/categories/immersive-experience#webpage",
         "url": "https://www.mimicimmersive.com/blog/categories/immersive-experience",
-        "name": "Immersive Experience Design | Mimic Immersive",
+        "name": "Immersive Experience Design Articles | Mimic Immersive",
         "description": "Explore immersive experience design for exhibitions, retail, events and brand activations using XR, interactive media and spatial storytelling.",
         "inLanguage": "en",
         "isPartOf": {
