@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import '../styles/immersive-scenes.css';
 import { route, logo } from '../data/site';
+import fontUrl from '../../public/fonts/inter-text.woff2?url';
 const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.props;
 ---
 <!doctype html>
@@ -15,7 +16,7 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
     {page?.canonical && <link rel="canonical" href={page.canonical} />}
     {page?.jsonld.map((data: any) => <script type="application/ld+json" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />)}
     <link rel="icon" type="image/svg+xml" href={route('favicon.svg')} />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href={route('fonts/inter-text.woff2')} />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href={fontUrl} />
     <meta name="theme-color" content="#101211" />
   </head>
   <body class:list={{'immersive-home': page?.slug === ''}}>
@@ -35,12 +36,13 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
       <div class="footer-bottom"><span>© 2026 Mimic Immersive by <a href="https://www.mimicproductions.com/" target="_blank" rel="noopener noreferrer">Mimic Productions</a></span><div><a href={route('imprint')}>Imprint</a><a href={route('privacy-policy')}>Privacy Policy</a><a href="https://www.instagram.com/mimic_immersive/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/mimicimmersive/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><a href="#main">Back to top</a></div>
     </footer>
     <script>
-      import { gsap } from 'gsap';
-      import { ScrollTrigger } from 'gsap/ScrollTrigger';
-      gsap.registerPlugin(ScrollTrigger);
-      if (!document.body.classList.contains('immersive-home')) {
+      import { afterFirstPaint } from '../scripts/defer';
+      afterFirstPaint(async () => {
+      if (!document.body.classList.contains('immersive-home') && matchMedia('(min-width: 801px) and (prefers-reduced-motion: no-preference)').matches) {
+        const [{gsap},{ScrollTrigger}] = await Promise.all([import('gsap'),import('gsap/ScrollTrigger')]);
+        gsap.registerPlugin(ScrollTrigger);
         const motion=gsap.matchMedia();
-        motion.add('(prefers-reduced-motion: no-preference)',()=>{
+        motion.add('(min-width: 801px) and (prefers-reduced-motion: no-preference)',()=>{
           document.querySelectorAll<HTMLElement>('.page-hero > .media,.services-hero > .media,.article-cover').forEach(frame=>{
             const targets=frame.querySelectorAll('img,video');
             gsap.fromTo(targets,{scale:1.12,yPercent:-3},{scale:1.04,yPercent:3,ease:'none',scrollTrigger:{trigger:frame,start:'top bottom',end:'bottom top',scrub:.7}});
@@ -56,6 +58,7 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
         });
         window.addEventListener('pagehide',()=>motion.revert(),{once:true});
       }
+      });
       const stickyHeader=document.querySelector<HTMLElement>('.site-header');
       let headerScrolled:boolean|undefined;
       const updateHeader=()=>{const scrolled=scrollY>30;if(scrolled===headerScrolled)return;headerScrolled=scrolled;document.body.classList.toggle('has-scrolled',scrolled);stickyHeader?.style.setProperty('backdrop-filter',scrolled?'blur(22px) saturate(1.3)':'none');};
@@ -66,22 +69,39 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
       document.querySelectorAll('#site-nav a').forEach(a => a.addEventListener('click',closeMenu));
       document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeMenu(); toggle?.focus(); } });
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-      const videos = document.querySelectorAll<HTMLVideoElement>('[data-ambient-video]');
-      const observer = new IntersectionObserver(entries => entries.forEach(({isIntersecting,target}) => {
-        const v = target as HTMLVideoElement;
-        if (isIntersecting && (!v.closest('[data-scene]') || v.closest<HTMLElement>('[data-scene]')?.dataset.active === 'true') && !reduced.matches && document.visibilityState === 'visible' && document.body.dataset.motion !== 'paused') {
-          if (!v.src && v.dataset.src) v.src = v.dataset.src;
-          v.muted = true; v.play().catch(() => {});
+      const videos = [...document.querySelectorAll<HTMLVideoElement>('[data-ambient-video]')];
+      const visible = new Set<HTMLVideoElement>();
+      const connection = (navigator as any).connection;
+      let mediaReady = false;
+      const canPlay = () => mediaReady && !reduced.matches && !document.hidden && !connection?.saveData && !/^(slow-)?2g$/.test(connection?.effectiveType || '');
+      const syncVideos = () => videos.forEach(v => {
+        const scene = v.closest<HTMLElement>('[data-scene]');
+        if (visible.has(v) && canPlay() && (!scene || scene.dataset.active === 'true')) {
+          if (!v.src) {
+            // The sibling image already supplies the responsive poster. Avoid
+            // downloading every offscreen video poster during initial loading.
+            const img = v.parentElement?.querySelector('img');
+            if (img?.complete && img.currentSrc) v.poster = img.currentSrc;
+            const src = innerWidth <= 700 && v.dataset.srcMobile ? v.dataset.srcMobile : v.dataset.src;
+            if (src) v.src = src;
+          }
+          v.muted = true;
+          if (v.paused) v.play().catch(() => {});
         } else v.pause();
-      }), {rootMargin:'100px'});
-      videos.forEach(v => observer.observe(v));
-      document.addEventListener('immersive:scenechange', () => {
-        videos.forEach(v => { const scene=v.closest<HTMLElement>('[data-scene]'); if (!scene) return;
-          if(scene.dataset.active === 'true' && !reduced.matches && document.body.dataset.motion !== 'paused' && !document.hidden){if(!v.src && v.dataset.src)v.src=v.dataset.src;v.muted=true;v.play().catch(()=>{});}else v.pause();
-        });
       });
-      reduced.addEventListener('change', e => { if (e.matches) videos.forEach(v => v.pause()); });
-      document.addEventListener('visibilitychange', () => { if (document.hidden) videos.forEach(v=>v.pause()); });
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(({isIntersecting,target}) => {
+          if (isIntersecting) visible.add(target as HTMLVideoElement);
+          else visible.delete(target as HTMLVideoElement);
+        });
+        syncVideos();
+      });
+      videos.forEach(v => observer.observe(v));
+      afterFirstPaint(() => { mediaReady = true; syncVideos(); });
+      document.addEventListener('immersive:scenechange', syncVideos);
+      reduced.addEventListener('change', syncVideos);
+      connection?.addEventListener('change', syncVideos);
+      document.addEventListener('visibilitychange', syncVideos);
     </script>
   </body>
 </html>

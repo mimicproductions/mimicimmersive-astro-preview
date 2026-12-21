@@ -25,6 +25,7 @@ jobs:
           PREVIEW_BASE: /mimicimmersive-astro-preview
       - run: npm run check:seo
       - run: npm run check:media
+      - run: npm run check:performance
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

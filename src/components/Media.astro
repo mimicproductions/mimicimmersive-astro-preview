@@ -1,9 +1,11 @@
 ---
-import { imageUrl, videoUrl } from '../data/site';
+import { responsiveImage, videoUrl } from '../data/site';
 const { image, video, alt = '', eager = false, class: className = '', controls = false } = Astro.props;
 const src = typeof image === 'string' ? image : image?.src;
+const attrs = responsiveImage(src, eager ? '(max-width: 700px) 150vw, 100vw' : '100vw');
+const mobileVideo = video?.qualities?.find((q:any)=>q.quality==='480p');
 ---
 <div class:list={['media', className]}>
-  {src && <img src={imageUrl(src, eager ? 1920 : 1400)} alt={alt || image?.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'auto'} />}
-  {video && <video data-ambient-video data-src={videoUrl(video)} poster={imageUrl(src, eager ? 1920 : 1400)} muted loop playsinline preload="none" aria-label={alt} controls={controls}></video>}
+  {src && <img {...attrs} width={attrs.width || image?.width} height={attrs.height || image?.height} alt={alt || image?.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'auto'} />}
+  {video && <video data-ambient-video data-src={videoUrl(video)} data-src-mobile={mobileVideo ? `https://video.wixstatic.com/${mobileVideo.url}` : undefined} muted loop playsinline preload="none" aria-label={alt} controls={controls}></video>}
 </div>

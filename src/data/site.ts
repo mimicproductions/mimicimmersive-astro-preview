@@ -1,25 +1,52 @@
 import pages from './pages.json';
 import blog from './blog.json';
+import imageVariants from './image-variants.json';
 export { pages, blog };
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const route = (path = '') => `${base}/${path.replace(/^\//, '')}`;
 export const pageFor = (slug: string) => pages.find(p => p.slug === slug)!;
-export const imageUrl = (src: string, width = 1600) => {
+const localImagePath = (src: string) => {
+  if (src.startsWith('https://mimicproductions.github.io/mimicimmersive-astro-preview/')) return src.split('/mimicimmersive-astro-preview/')[1];
+  if (src.startsWith('/')) return src.slice(base.length + 1);
+  return null;
+};
+export const imageUrl = (src: string, width = 1280) => {
   if (!src) return '';
-  if(src.startsWith('https://mimicproductions.github.io/mimicimmersive-astro-preview/')) return route(src.split('/mimicimmersive-astro-preview/')[1]);
+  const local = localImagePath(src);
+  if (local !== null) {
+    const entry = (imageVariants as any)[local];
+    if (entry) return route((entry.variants.find((v: any) => v.width >= width) || entry.variants.at(-1)).src);
+    return route(local);
+  }
   const original = src.split('/v1/')[0];
   if (!original.includes('static.wixstatic.com/media/')) return src;
-  return `${original}/v1/fit/w_${width},h_${Math.round(width * .8)},q_85/${original.split('/').pop()}`;
+  return `${original}/v1/fit/w_${width},h_${Math.round(width * .8)},q_82,enc_avif,quality_auto/${original.split('/').pop()}`;
 };
+export function responsiveImage(src: string, sizes = '100vw') {
+  if (!src) return {};
+  const local = localImagePath(src), entry = local !== null ? (imageVariants as any)[local] : null;
+  if (entry) return {src:imageUrl(src),srcset:entry.variants.map((v:any)=>`${route(v.src)} ${v.width}w`).join(', '),sizes,width:entry.width,height:entry.height};
+  if (src.includes('static.wixstatic.com/media/')) return {src:imageUrl(src),srcset:[480,800,1280,1920].map(w=>`${imageUrl(src,w)} ${w}w`).join(', '),sizes};
+  return {src:imageUrl(src)};
+}
 export const imageOriginal = (src: string) => src?.split('/v1/')[0] || '';
 export const videoUrl = (video: any) => video?.src ? video.src : video?.qualities?.length
   ? `https://video.wixstatic.com/${(video.qualities.find((q: any) => q.quality === '720p') || video.qualities.at(-1)).url}` : '';
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export function localLinks(html: string) {
   const aliases:Record<string,string>={'/contact':'/#contact','/contact/':'/#contact','/#contact-us':'/#contact','/post/immersive-retail-experiences-practical-guide-brands':'/post/immersive-retail-experiences-guide-for-brands'};
+  html = html.replace(/<img\b[^>]*>/g, tag => {
+    const src = tag.match(/\bsrc="([^"]+)"/)?.[1];
+    if (!src) return tag;
+    const attrs = responsiveImage(src, '(min-width: 901px) 70vw, 100vw');
+    const cleaned = tag.replace(/\s(?:src|srcset|sizes|loading|decoding|fetchpriority)="[^"]*"/g, '');
+    const escape = (value:any) => String(value).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+    const extra = Object.entries(attrs).filter(([k])=>!['width','height'].includes(k)).map(([k,v])=>`${k}="${escape(v)}"`).join(' ');
+    return cleaned.replace(/\s*\/?>$/,  ` ${extra} loading="lazy" decoding="async">`);
+  });
   return html.replace(/src="https:\/\/mimicproductions\.github\.io\/mimicimmersive-astro-preview\/([^"<> ]*)"/g, (_, path) => `src="${route(path)}"`).replace(/href="https:\/\/www\.mimicimmersive\.com(\/?[^"<> ]*)"/g, (_, path) => `href="${route(aliases[path]||path)}"`);
 }
-export const logo = 'https://static.wixstatic.com/media/c0d39c_4ae1527712004fef829cfad7ef8a000f~mv2.png/v1/crop/x_0,y_711,w_1920,h_499/fill/w_354,h_92,al_c,q_85/mimic%20immersive%20logo.png';
+export const logo = 'https://static.wixstatic.com/media/c0d39c_4ae1527712004fef829cfad7ef8a000f~mv2.png/v1/crop/x_0,y_711,w_1920,h_499/fill/w_354,h_92,al_c,q_85,enc_avif,quality_auto/mimic%20immersive%20logo.png';
 export function groups(page: any) {
   const list: any[] = []; let current: any;
   for (const b of page.blocks.slice(1)) {

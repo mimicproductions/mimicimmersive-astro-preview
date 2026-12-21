@@ -48,3 +48,10 @@
 .productions-link{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;color:#f2f2e9}.productions-link:hover{color:#d8ff72}
 .services-opening>p{max-width:none;width:100%}
 @media(max-width:700px){.story-why.immersive-scene{display:block;min-height:0}.story-why .scene-backdrop>.media>img{height:540px;object-position:35% top}.story-why.immersive-scene:after{background:linear-gradient(0deg,#0a100d 0%,#0a100d 42%,#0a100dc9 67%,#0a100d15 96%)}.story-why .scene-copy{width:100%;max-width:none;padding:420px var(--pad) 65px}.story-why .story-why-copy p{font-size:14px}.story-why .story-why-copy h2{margin-bottom:24px}}
+
+/* Keep the mobile menu responsive without compositing the page behind it. */
+@media(max-width:800px){
+  .site-header,.immersive-home .site-header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transition:none}
+  .nav-open main,.nav-open .site-footer{visibility:hidden}
+  .nav-open .site-header nav{contain:layout paint}
+}

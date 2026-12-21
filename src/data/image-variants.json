@@ -1,0 +1,638 @@
+{
+  "ar-wayfinding-concept.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/ar-wayfinding-concept-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 20294
+      },
+      {
+        "src": "optimized/ar-wayfinding-concept-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 39918
+      },
+      {
+        "src": "optimized/ar-wayfinding-concept-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 73218
+      },
+      {
+        "src": "optimized/ar-wayfinding-concept-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 103256
+      }
+    ]
+  },
+  "cinema-depth-concept.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/cinema-depth-concept-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 27006
+      },
+      {
+        "src": "optimized/cinema-depth-concept-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 56950
+      },
+      {
+        "src": "optimized/cinema-depth-concept-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 106348
+      },
+      {
+        "src": "optimized/cinema-depth-concept-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 153692
+      }
+    ]
+  },
+  "concept-digital-mirror.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/concept-digital-mirror-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 16098
+      },
+      {
+        "src": "optimized/concept-digital-mirror-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 35194
+      },
+      {
+        "src": "optimized/concept-digital-mirror-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 68436
+      },
+      {
+        "src": "optimized/concept-digital-mirror-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 100794
+      }
+    ]
+  },
+  "concept-experience-design.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/concept-experience-design-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 23078
+      },
+      {
+        "src": "optimized/concept-experience-design-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 57494
+      },
+      {
+        "src": "optimized/concept-experience-design-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 127904
+      },
+      {
+        "src": "optimized/concept-experience-design-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 190052
+      }
+    ]
+  },
+  "concept-holographic-display.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/concept-holographic-display-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 29764
+      },
+      {
+        "src": "optimized/concept-holographic-display-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 68798
+      },
+      {
+        "src": "optimized/concept-holographic-display-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 136230
+      },
+      {
+        "src": "optimized/concept-holographic-display-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 196964
+      }
+    ]
+  },
+  "concept-interactive-floor.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/concept-interactive-floor-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 17276
+      },
+      {
+        "src": "optimized/concept-interactive-floor-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 37330
+      },
+      {
+        "src": "optimized/concept-interactive-floor-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 75336
+      },
+      {
+        "src": "optimized/concept-interactive-floor-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 109636
+      }
+    ]
+  },
+  "media/ai-art.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/ai-art-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 20138
+      },
+      {
+        "src": "optimized/ai-art-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 53616
+      },
+      {
+        "src": "optimized/ai-art-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 139620
+      },
+      {
+        "src": "optimized/ai-art-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 231496
+      }
+    ]
+  },
+  "media/brand-activation.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/brand-activation-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 10378
+      },
+      {
+        "src": "optimized/brand-activation-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 20160
+      },
+      {
+        "src": "optimized/brand-activation-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 37336
+      },
+      {
+        "src": "optimized/brand-activation-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 52554
+      }
+    ]
+  },
+  "media/customer-avatar.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/customer-avatar-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 28320
+      },
+      {
+        "src": "optimized/customer-avatar-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 60818
+      },
+      {
+        "src": "optimized/customer-avatar-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 116300
+      },
+      {
+        "src": "optimized/customer-avatar-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 164438
+      }
+    ]
+  },
+  "media/event-design.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/event-design-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 34354
+      },
+      {
+        "src": "optimized/event-design-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 82252
+      },
+      {
+        "src": "optimized/event-design-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 173080
+      },
+      {
+        "src": "optimized/event-design-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 255866
+      }
+    ]
+  },
+  "media/experience-guide.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/experience-guide-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 25200
+      },
+      {
+        "src": "optimized/experience-guide-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 55918
+      },
+      {
+        "src": "optimized/experience-guide-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 112254
+      },
+      {
+        "src": "optimized/experience-guide-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 162794
+      }
+    ]
+  },
+  "media/holo-story.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/holo-story-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 11852
+      },
+      {
+        "src": "optimized/holo-story-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 24132
+      },
+      {
+        "src": "optimized/holo-story-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 47170
+      },
+      {
+        "src": "optimized/holo-story-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 70690
+      }
+    ]
+  },
+  "media/installation-guide.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/installation-guide-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 23444
+      },
+      {
+        "src": "optimized/installation-guide-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 61248
+      },
+      {
+        "src": "optimized/installation-guide-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 135018
+      },
+      {
+        "src": "optimized/installation-guide-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 198400
+      }
+    ]
+  },
+  "media/light-painting.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/light-painting-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 7414
+      },
+      {
+        "src": "optimized/light-painting-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 15980
+      },
+      {
+        "src": "optimized/light-painting-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 32042
+      },
+      {
+        "src": "optimized/light-painting-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 49094
+      }
+    ]
+  },
+  "media/light-portrait.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/light-portrait-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 14418
+      },
+      {
+        "src": "optimized/light-portrait-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 34948
+      },
+      {
+        "src": "optimized/light-portrait-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 77770
+      },
+      {
+        "src": "optimized/light-portrait-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 121620
+      }
+    ]
+  },
+  "media/network-hero.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/network-hero-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 19190
+      },
+      {
+        "src": "optimized/network-hero-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 42294
+      },
+      {
+        "src": "optimized/network-hero-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 89102
+      },
+      {
+        "src": "optimized/network-hero-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 136478
+      }
+    ]
+  },
+  "media/service-events.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/service-events-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 39340
+      },
+      {
+        "src": "optimized/service-events-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 89134
+      },
+      {
+        "src": "optimized/service-events-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 183766
+      },
+      {
+        "src": "optimized/service-events-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 266652
+      }
+    ]
+  },
+  "media/xr-collaboration.jpg": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "optimized/xr-collaboration-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 28802
+      },
+      {
+        "src": "optimized/xr-collaboration-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 59152
+      },
+      {
+        "src": "optimized/xr-collaboration-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 112424
+      },
+      {
+        "src": "optimized/xr-collaboration-1672.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 155944
+      }
+    ]
+  },
+  "motion/kinetic-fins.jpg": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "src": "optimized/kinetic-fins-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 7378
+      },
+      {
+        "src": "optimized/kinetic-fins-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 13292
+      },
+      {
+        "src": "optimized/kinetic-fins-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 16312
+      }
+    ]
+  },
+  "motion/light-ribbon.jpg": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "src": "optimized/light-ribbon-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 3284
+      },
+      {
+        "src": "optimized/light-ribbon-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 7806
+      },
+      {
+        "src": "optimized/light-ribbon-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 12900
+      }
+    ]
+  },
+  "motion/scene-pipeline.jpg": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "src": "optimized/scene-pipeline-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 3576
+      },
+      {
+        "src": "optimized/scene-pipeline-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 7304
+      },
+      {
+        "src": "optimized/scene-pipeline-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 10410
+      }
+    ]
+  },
+  "motion/signal-field.jpg": {
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "src": "optimized/signal-field-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 11534
+      },
+      {
+        "src": "optimized/signal-field-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 28812
+      },
+      {
+        "src": "optimized/signal-field-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 40680
+      }
+    ]
+  }
+}

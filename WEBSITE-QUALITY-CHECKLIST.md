@@ -45,3 +45,10 @@ Use this before calling a website ready. A successful generation, build or image
 - [ ] Report what was checked and any remaining issue. Do not mark an unchecked page or asset as reviewed.
 
 Hosting/CDN and server-side logs may still record review requests.
+
+## Mobile performance
+
+- [ ] Run `npm run check:performance` and protected Lighthouse mobile audits. Report lab results separately from real-user Core Web Vitals.
+- [ ] Confirm one font download, responsive image candidates, lazy article-body images in source HTML, and no offscreen video sources or parser-discovered posters.
+- [ ] Verify mobile navigation, journal search, deferred contact initialization, reduced motion and Save-Data without submitting a lead.
+- [ ] Preserve original media and editorial identity when shipping responsive derivatives. Inspect full desktop/mobile layouts after optimization.

@@ -8,6 +8,8 @@ ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
 PREFIX='/mimicimmersive-astro-preview'
 ALIASES=json.loads((ROOT/'scripts/media-aliases.json').read_text())
+VARIANTS=json.loads((ROOT/'src/data/image-variants.json').read_text())
+ORIGINALS={'/'+v['src']:'/'+key for key,entry in VARIANTS.items() for v in entry['variants']}
 VOID={'img','video-source','source','input','br','hr','meta','link','area','base','embed','param','track','wbr','col'}
 def identity(src):
     src=src.split('/v1/')[0].split('?')[0]
@@ -15,7 +17,7 @@ def identity(src):
     if u.hostname=='mimicproductions.github.io' or not u.hostname:
         path=unquote(u.path)
         if path.startswith(PREFIX+'/'):path=path[len(PREFIX):]
-        return path
+        return ORIGINALS.get(path,path)
     return ALIASES.get(src,src)
 class MediaParser(HTMLParser):
     def __init__(self,page):super().__init__();self.stack=[];self.page=page;self.items=[]
@@ -41,6 +43,8 @@ for i in items:
 duplicates=[v for v in owners.values() if len(v)>1]
 byte_duplicates=[v for v in byte_owners.values() if len(set(i['asset'] for i in v))>1]
 missing=[i for i in items if i['asset'].startswith('/') and not (DIST/i['asset'].lstrip('/')).is_file()]
+variant_missing=[v['src'] for entry in VARIANTS.values() for v in entry['variants'] if not (DIST/v['src']).is_file()]
+if variant_missing:print('Missing responsive variants:',variant_missing);sys.exit(1)
 empty_alt=[i for i in items if i['type']=='img' and not i['alt'].strip()]
 result={'placements':len(items),'images':sum(i['type']=='img' for i in items),'videos':sum(i['type']=='video' for i in items),'duplicates':duplicates,'identicalFiles':byte_duplicates,'missingFiles':missing,'missingAlt':empty_alt,'placementsByAsset':items,'brandingException':'Shared site branding and partner logos only. Article teasers use text, not reused cover images.'}
 (ROOT/'media-review.json').write_text(json.dumps(result,indent=2)+'\n')
