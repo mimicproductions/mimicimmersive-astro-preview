@@ -19,7 +19,8 @@ const robots=page&&isProduction?'index, follow':'noindex, nofollow';
     <meta name="robots" content={robots} />
     {page?.canonical && <link rel="canonical" href={page.canonical} />}
     {page?.jsonld.map((data: any) => <script type="application/ld+json" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />)}
-    <link rel="icon" type="image/svg+xml" href={route('favicon.svg')} />
+    <link rel="icon" type="image/png" href={route('favicon-mimic.png')} />
+    <link rel="apple-touch-icon" href={route('favicon-mimic.png')} />
     <link rel="preload" as="font" type="font/woff2" crossorigin href={fontUrl} />
     <meta name="theme-color" content="#101211" />
   </head>
