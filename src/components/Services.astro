@@ -1,9 +1,9 @@
 ---
-import {groups,pageFor,route,sectionMedia} from '../data/site';
+import {groups,route,sectionMedia} from '../data/site';
 import Media from './Media.astro';
 import Contact from './Contact.astro';
 const {page:p}=Astro.props;
-const services=[...groups(p), ...groups(pageFor('tech')).filter(s=>s.id==='motion-capture')];
+const services=groups(p).filter(s=>s.id!=='motion-capture');
 const labels:Record<string,string>={'XR':'Extended reality','INTERACTIVE AVATARS':'Interactive avatars','EVENTS':'Events','3D MIRROR':'3D mirrors','REAL-TIME LIGHT PAINTINGS':'Real-time light paintings','INTERACTIVE PROJECTION MAPPING':'Projection mapping','INTERACTIVE SHADOW PLAY':'Interactive shadow play','LIVING LIGHT PORTRAITS':'Living light portraits','AI ART':'AI art'};
 ---
 <section class="services-hero">

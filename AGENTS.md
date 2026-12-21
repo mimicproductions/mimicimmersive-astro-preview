@@ -13,3 +13,5 @@ Prefer local previews for browser checks. Install request blocking before naviga
 The owner requested plain text buttons and links without decorative arrow icons. Do not reintroduce diagonal or scroll arrows inside links, including brand and article teaser links.
 
 Do not add decorative small taglines, eyebrow labels or section counters. The owner removed the hero footline (“Digital imagination. Physical presence.” / “Step inside”) and similar labels. Keep functional navigation, form labels and contact information.
+
+Do not list Motion Capture on the Services page. Its opening paragraph uses the full content width. Keep the homepage studio character collage blended into the section background, with the Mimic Productions name linked to its website.

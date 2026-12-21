@@ -1,3 +1,5 @@
+Latest follow-up: the “Why Mimic Immersive” collage is now a blended section background, and the company name in its text links to Mimic Productions. Removed Motion Capture from the Services list and chapters; the introductory paragraph spans the full content width.
+
 Latest owner follow-up: gallery headings and descriptions use the same left/right gutter and shared spacing. Removed decorative eyebrow labels, section counters and the hero footline across the preview; retained functional navigation, form messages and contact labels.
 
 Owner follow-up: the homepage journal teaser (“From the studio”) has also been removed. The Journal page remains available through main navigation.
