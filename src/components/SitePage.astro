@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Home from './Home.astro';
+import ContentPage from './ContentPage.astro';
+import Services from './Services.astro';
+import Mimicverse from './Mimicverse.astro';
+import Journal from './Journal.astro';
+import Article from './Article.astro';
+import PrivacyPolicy from './PrivacyPolicy.astro';
+const {page,post=null,journal=null,related=null}=Astro.props;
+---
+
+<Layout page={page} active={page.slug.startsWith('post/')||page.slug.startsWith('blog')?'blog':page.slug}>
+  {page.slug===''?<Home />:page.slug.startsWith('post/')?<Article page={page} post={post} posts={related}/>:page.slug.startsWith('blog')?<Journal page={page} posts={journal.posts} categories={journal.categories} categoryId={journal.categoryId}/>:page.slug==='services'?<Services page={page}/>:page.slug==='mimicverse'?<Mimicverse />:['tech','about'].includes(page.slug)?<ContentPage page={page}/>:page.slug==='privacy-policy'?<PrivacyPolicy />:<section class="legal-page section-pad"><h1>{page.slug==='imprint'?'Imprint':'Privacy Policy'}</h1>{page.slug==='imprint'&&<><p>MP Mimic Productions GmbH</p><address>August-Bebel-Str. 26<br />14482 Potsdam, Germany</address><p><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a><br /><a href="tel:+493046605444">+49 (0)30 466 05 444</a></p></>}{page.blocks.map((b:any)=><p>{b.text}</p>)}</section>}
+</Layout>

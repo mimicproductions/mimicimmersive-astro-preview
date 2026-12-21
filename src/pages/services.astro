@@ -1,0 +1,8 @@
+---
+import SitePage from '../components/SitePage.astro';
+import {pageFor} from '../data/site';
+import {productionMetadata} from '../data/live-blog';
+const page=productionMetadata(pageFor("services"));
+Astro.response.headers.set('Cache-Control','public, max-age=0, s-maxage=300');
+---
+<SitePage page={page}/>

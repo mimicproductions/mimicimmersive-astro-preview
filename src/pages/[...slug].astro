@@ -1,16 +1,6 @@
 ---
-import {pages} from '../data/site';
+Astro.response.status=404;
 import Layout from '../layouts/Layout.astro';
-import Home from '../components/Home.astro';
-import ContentPage from '../components/ContentPage.astro';
-import Services from '../components/Services.astro';
-import Mimicverse from '../components/Mimicverse.astro';
-import Journal from '../components/Journal.astro';
-import Article from '../components/Article.astro';
-import PrivacyPolicy from '../components/PrivacyPolicy.astro';
-export function getStaticPaths(){return [...new Map(pages.map(page=>[page.slug,page])).values()].map(page=>({params:{slug:page.slug||undefined},props:{page}}));}
-const {page}=Astro.props;
+import {route} from '../data/site';
 ---
-<Layout page={page} active={page.slug.startsWith('post/')||page.slug.startsWith('blog')?'blog':page.slug}>
-  {page.slug===''?<Home />:page.slug.startsWith('post/')?<Article page={page}/>:page.slug.startsWith('blog')?<Journal page={page}/>:page.slug==='services'?<Services page={page}/>:page.slug==='mimicverse'?<Mimicverse />:['tech','about'].includes(page.slug)?<ContentPage page={page}/>:page.slug==='privacy-policy'?<PrivacyPolicy />:<section class="legal-page section-pad"><h1>{page.slug==='imprint'?'Imprint':'Privacy Policy'}</h1>{page.slug==='imprint'&&<><p>MP Mimic Productions GmbH</p><address>August-Bebel-Str. 26<br />14482 Potsdam, Germany</address><p><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a><br /><a href="tel:+493046605444">+49 (0)30 466 05 444</a></p></>}{page.blocks.map((b:any)=><p>{b.text}</p>)}</section>}
-</Layout>
+<Layout title="Page not found | Mimic Immersive"><section class="not-found section-pad"><span class="eyebrow">404 / Outside this world</span><h1>A little beyond<br />the experience.</h1><p>The page you’re looking for couldn’t be found.</p><a class="button light" href={route()}>Back to our world </a></section></Layout>

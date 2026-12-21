@@ -15,3 +15,5 @@ The owner requested plain text buttons and links without decorative arrow icons.
 Do not add decorative small taglines, eyebrow labels or section counters. The owner removed the hero footline (“Digital imagination. Physical presence.” / “Step inside”) and similar labels. Keep functional navigation, form labels and contact information.
 
 Do not list Motion Capture on the Services page. Its opening paragraph uses the full content width. Keep the homepage studio character collage blended into the section background, with the Mimic Productions name linked to its website.
+
+Production branch: the owner explicitly authorized the live-domain Wix Headless migration on 21 December 2026. Preserve the existing 44 URL paths, parent Blog/Forms data, analytics configuration and production canonical host. Release to the migration child and verify before finalizing the parent. The GitHub preview remains separate and noindex.

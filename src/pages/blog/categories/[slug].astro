@@ -1,0 +1,10 @@
+---
+import SitePage from '../../../components/SitePage.astro';
+import {liveJournal} from '../../../data/live-blog';
+import {WIX_APPS} from '@wix/essentials';
+export const wixMetadata={appDefId:WIX_APPS.blogs.id,pageIdentifier:WIX_APPS.blogs.categoryPageMetadata.pageIdentifier,identifiers:{slug:WIX_APPS.blogs.categoryPageMetadata.identifiers.slug}};
+let journal;
+try{journal=await liveJournal('blog/categories/'+Astro.params.slug);if(!journal)return Astro.rewrite('/404')}catch(error){console.error('Wix category read failed',error);return new Response('Journal temporarily unavailable',{status:503,headers:{'Retry-After':'60'}})}
+Astro.response.headers.set('Cache-Control','public, max-age=0, s-maxage=60');
+---
+<SitePage page={journal.page} journal={journal}/>

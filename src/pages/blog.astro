@@ -1,0 +1,8 @@
+---
+import SitePage from '../components/SitePage.astro';
+import {liveJournal} from '../data/live-blog';
+let journal;
+try{journal=await liveJournal('blog')}catch(error){console.error('Wix blog read failed',error);return new Response('Journal temporarily unavailable',{status:503,headers:{'Retry-After':'60'}})}
+Astro.response.headers.set('Cache-Control','public, max-age=0, s-maxage=60');
+---
+<SitePage page={journal.page} journal={journal}/>

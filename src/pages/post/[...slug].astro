@@ -1,0 +1,10 @@
+---
+import SitePage from '../../components/SitePage.astro';
+import {livePostPage,livePosts,presentationPost} from '../../data/live-blog';
+import {WIX_APPS} from '@wix/essentials';
+export const wixMetadata={appDefId:WIX_APPS.blogs.id,pageIdentifier:WIX_APPS.blogs.postPageMetadata.pageIdentifier,identifiers:{slug:WIX_APPS.blogs.postPageMetadata.identifiers.slug}};
+let article,related;
+try{article=await livePostPage(Astro.params.slug||'');if(!article)return Astro.rewrite('/404');related=(await livePosts()).map(presentationPost)}catch(error){console.error('Wix post read failed',error);return new Response('Article temporarily unavailable',{status:503,headers:{'Retry-After':'60'}})}
+Astro.response.headers.set('Cache-Control','public, max-age=0, s-maxage=60');
+---
+<SitePage page={article.page} post={article.post} related={related}/>

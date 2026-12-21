@@ -4,6 +4,10 @@ import '../styles/immersive-scenes.css';
 import { route, logo } from '../data/site';
 import fontUrl from '../../public/fonts/inter-text.woff2?url';
 const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.props;
+const forwardedUrl=Astro.request.headers.get('x-wix-forwarded-url');
+const publicUrl=forwardedUrl&&URL.canParse(forwardedUrl)&&/^https?:$/.test(new URL(forwardedUrl).protocol)?new URL(forwardedUrl):Astro.url;
+const isProduction=['www.mimicimmersive.com','mimicimmersive.com'].includes(publicUrl.hostname);
+const robots=page&&isProduction?'index, follow':'noindex, nofollow';
 ---
 <!doctype html>
 <html lang="en">
@@ -12,7 +16,7 @@ const { page, title = page?.title || 'Mimic Immersive', active = '' } = Astro.pr
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {page?.metas.filter((m: any) => m.name !== 'robots').map((m: any) => <meta {...m} />)}
-    <meta name="robots" content="noindex, nofollow" />
+    <meta name="robots" content={robots} />
     {page?.canonical && <link rel="canonical" href={page.canonical} />}
     {page?.jsonld.map((data: any) => <script type="application/ld+json" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />)}
     <link rel="icon" type="image/svg+xml" href={route('favicon.svg')} />
