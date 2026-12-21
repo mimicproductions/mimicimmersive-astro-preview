@@ -1,3 +1,5 @@
+Latest owner follow-up: gallery headings and descriptions use the same left/right gutter and shared spacing. Removed decorative eyebrow labels, section counters and the hero footline across the preview; retained functional navigation, form messages and contact labels.
+
 Owner follow-up: the homepage journal teaser (“From the studio”) has also been removed. The Journal page remains available through main navigation.
 
 Owner follow-up: removed the Mimicverse brand directory from the homepage. The complete 27-brand directory is on the Mimicverse page. Decorative arrows have been removed from buttons, brand links and article links throughout the preview.

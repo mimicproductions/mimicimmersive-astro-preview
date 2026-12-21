@@ -15,14 +15,14 @@ const films=[
 <section class="home-hero film-hero">
   <Media image={p.images[2]} video={p.videos[1]} alt="Immersive light installation from Mimic Immersive’s existing media" eager />
   <div class="hero-shade"></div>
-  <div class="hero-copy"><span class="eyebrow hero-kicker">Mimic Immersive / Art meets interaction</span><h1>Spaces that <br/><em>respond to you.</em></h1><p class="hero-description">Immersive art, interactive installations and XR experiences. Designed to bring people into the story.</p><div class="hero-bottom"><a href="#experiences" class="hero-explore text-link">Explore our work </a></div></div><div class="hero-footline"><span>Digital imagination. Physical presence.</span><a href="#about-our-work">Step inside </a></div>
+  <div class="hero-copy"><h1>Spaces that <br/><em>respond to you.</em></h1><p class="hero-description">Immersive art, interactive installations and XR experiences. Designed to bring people into the story.</p><div class="hero-bottom"><a href="#experiences" class="hero-explore text-link">Explore our work </a></div></div>
 </section>
 
 <section class="studio-intro"><p>{p.blocks[1].text}</p><a class="text-link" href={route('about')}>About the studio</a></section>
 <section class="film-gallery" id="experiences" aria-label="Immersive experiences">
-  {films.map((film,i)=><a class:list={['film-card',{'film-wide':i===0||i===3}]} data-scene data-scene-index={i} href={route((film.tech?'tech':'services')+'#'+film.path)}><Media image={film.image} video={film.video} alt={film.path==='interactive-avatars'?mimicMindsAvatar.image.alt:`${film.title}, from Mimic Immersive’s existing media`} /><div class="film-caption"><div><h2>{film.title}</h2><p>{film.description}</p></div><span>{String(i+1).padStart(2,'0')} / {String(films.length).padStart(2,'0')}</span></div></a>)}
+  {films.map((film,i)=><a class:list={['film-card',{'film-wide':i===0||i===3}]} data-scene data-scene-index={i} href={route((film.tech?'tech':'services')+'#'+film.path)}><Media image={film.image} video={film.video} alt={film.path==='interactive-avatars'?mimicMindsAvatar.image.alt:`${film.title}, from Mimic Immersive’s existing media`} /><div class="film-caption"><div><h2>{film.title}</h2><p>{film.description}</p></div></div></a>)}
 </section>
-<section class="home-services section-pad"><div class="section-heading"><h2>Explore our services</h2><a class="text-link" href={route('services')}>All services</a></div><nav class="service-index" aria-label="Services overview">{groups(services).map((s,i)=><a href={route('services#'+s.id)}><span>{String(i+1).padStart(2,'0')}</span><span>{s.title}</span></a>)}</nav></section>
+<section class="home-services section-pad"><div class="section-heading"><h2>Explore our services</h2><a class="text-link" href={route('services')}>All services</a></div><nav class="service-index" aria-label="Services overview">{groups(services).map((s,i)=><a href={route('services#'+s.id)}><span>{s.title}</span></a>)}</nav></section>
 <StudioStory />
 <Contact cinematic />
 

@@ -4,5 +4,5 @@ const { post, large = false } = Astro.props;
 ---
 <a class:list={['post-card',{'post-card-large':large}]} href={route('post/'+post.slug)}>
 
-  <div class="post-meta"><span>Journal</span><span>{post.minutesToRead} min read</span></div><h3>{post.title}</h3><p>{post.excerpt}</p>
+  <div class="post-meta"><span>{post.minutesToRead} min read</span></div><h3>{post.title}</h3><p>{post.excerpt}</p>
 </a>
