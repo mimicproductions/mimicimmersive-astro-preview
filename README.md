@@ -6,7 +6,7 @@ This `wix-production` branch backs up the live Astro frontend, including its sou
 
 ## Build and restore
 
-Use Node 24 (24.22.1 or newer for the Wix CLI) and npm. Run `npm ci`. Restore the production environment from Wix with `wix env pull`, then run `npm run build`. Environment files and credentials are intentionally excluded from Git.
+Use Node 24 (24.22.1 or newer for the Wix CLI) and npm. Run `npm ci`. Restore the production environment from Wix with `npx -y @wix/cli@latest env pull`, then run `npm run build`. Environment files and credentials are intentionally excluded from Git.
 
 Release the complete native Wix Astro build (`dist` and `.wix/build-metadata.json`) to the existing site. Do not upload only `dist/client` or replace it with a static website. Source is also stored with each Wix deployment.
 
