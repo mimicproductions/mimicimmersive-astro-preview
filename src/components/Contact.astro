@@ -27,8 +27,8 @@ const form=toForm(raw, (s: any)=> typeof s === 'string' ? s : '');
     const {createFormStore, FORM_ERROR}=await import('../wix/forms/form-store');
     const element=root.querySelector<HTMLFormElement>('form')!, notice=root.querySelector<HTMLElement>('.form-notice')!, button=element.querySelector<HTMLButtonElement>('[type=submit]')!, status=root.querySelector<HTMLElement>('.form-status')!, success=root.querySelector<HTMLElement>('.form-success')!;
     const store=createFormStore({formId:root.dataset.formId!});
-    element.addEventListener('input',e=>{const input=e.target as HTMLInputElement; if(input.name)store.setValue(input.name,input.value)});
-    element.addEventListener('focusout',e=>{const input=e.target as HTMLInputElement;if(input.name)store.validate(input.name)});
+    element.addEventListener('input',e=>{const input=e.target as HTMLInputElement; if(input.name){const wasInvalid=input.getAttribute('aria-invalid')==='true';store.setValue(input.name,input.value);if(wasInvalid)store.validate(input.name)}});
+    element.addEventListener('focusout',e=>{const input=e.target as HTMLInputElement;if((e as FocusEvent).relatedTarget===button)return;if(input.name)store.validate(input.name)});
     element.addEventListener('submit',async e=>{e.preventDefault();const outcome=await store.submit(e);if(outcome?.url)window.location.assign(outcome.url)});
     root.querySelector('[data-reset]')?.addEventListener('click',()=>{store.reset();element.reset()});
     let initialValuesSynced=false;
@@ -41,7 +41,7 @@ const form=toForm(raw, (s: any)=> typeof s === 'string' ? s : '');
         if(Object.keys(entered).length){store.setValues({...s.values,...entered});return;}
       }
       button.disabled=s.loading||!s.form||s.closed;
-      status.textContent=s.loading?'Connecting enquiry form…':s.closed?(s.form?.disabledMessage||'Please contact us by email.') : '';
+      status.textContent=s.loading?(s.form?'Sending enquiry…':'Connecting enquiry form…'):s.closed?(s.form?.disabledMessage||'Please contact us by email.') : '';
       const message=s.errors[FORM_ERROR]||'';notice.hidden=!message;notice.textContent=message;
       if(message && !s.form)status.textContent='You can also email info@mimicimmersive.com.';
       for(const input of element.querySelectorAll<HTMLInputElement|HTMLTextAreaElement>('input,textarea')){
