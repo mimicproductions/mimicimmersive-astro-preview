@@ -1,3 +1,5 @@
+Latest homepage and brand-directory follow-up: [HOME-SCENES-REVIEW.md](HOME-SCENES-REVIEW.md).
+
 Current media/design follow-up: see [MEDIA-REFRESH-REVIEW.md](MEDIA-REFRESH-REVIEW.md). Its placement counts and media ownership supersede the earlier imagery pass below.
 
 # Final preview review: 17 December 2026

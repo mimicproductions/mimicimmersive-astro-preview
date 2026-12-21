@@ -1,6 +1,6 @@
 {
-  "placements": 135,
-  "images": 122,
+  "placements": 130,
+  "images": 117,
   "videos": 13,
   "duplicates": [],
   "identicalFiles": [],
@@ -113,13 +113,19 @@
       "page": "index.html",
       "type": "img",
       "asset": "/motion/light-ribbon.jpg",
-      "alt": "Original motion study of a flowing light ribbon"
+      "alt": "Original code-generated motion study of a flowing light ribbon"
     },
     {
       "page": "index.html",
       "type": "video",
       "asset": "/motion/light-ribbon.mp4",
-      "alt": "Original motion study of a flowing light ribbon"
+      "alt": "Original code-generated motion study of a flowing light ribbon"
+    },
+    {
+      "page": "index.html",
+      "type": "img",
+      "asset": "https://static.wixstatic.com/media/2471da_e3651faaf66e4d16a2460e4ca1f5bc56~mv2.png",
+      "alt": "Red and plum alcoves, scent displays and flowers at the Doha International Book Fair installation"
     },
     {
       "page": "index.html",
@@ -150,36 +156,6 @@
       "type": "img",
       "asset": "/media/network-hero.jpg",
       "alt": "Connected creative technology studios, original concept illustration"
-    },
-    {
-      "page": "mimicverse/index.html",
-      "type": "img",
-      "asset": "https://static.wixstatic.com/media/c0d39c_25be4a66c22b4a3ab5f38bf99c79b41f~mv2.png",
-      "alt": "Mimic Minds Landscape.png"
-    },
-    {
-      "page": "mimicverse/index.html",
-      "type": "img",
-      "asset": "https://static.wixstatic.com/media/c0d39c_5fcc8c884373406390874fcf9173d19f~mv2.png",
-      "alt": "Mimic XR.png"
-    },
-    {
-      "page": "mimicverse/index.html",
-      "type": "img",
-      "asset": "https://static.wixstatic.com/media/c0d39c_a88ae00ff1114c5ab9e0bb4748b61890~mv2.png",
-      "alt": "Mimic Wellbeing.png"
-    },
-    {
-      "page": "mimicverse/index.html",
-      "type": "img",
-      "asset": "https://static.wixstatic.com/media/c0d39c_a7600943a0bf44ee800a827a865503bc~mv2.png",
-      "alt": "Mimic Education.png"
-    },
-    {
-      "page": "mimicverse/index.html",
-      "type": "img",
-      "asset": "https://static.wixstatic.com/media/c0d39c_eb25af0f562547ed85f32242564ac3a9~mv2.jpg",
-      "alt": "Mimic Advertising.jpg"
     },
     {
       "page": "post/3d-media-production-pipeline-for-realtime-experiences-and-installations/index.html",
@@ -526,20 +502,14 @@
     {
       "page": "post/mimic-immersive-at-the-doha-international-book-fair/index.html",
       "type": "img",
-      "asset": "https://static.wixstatic.com/media/2471da_e3651faaf66e4d16a2460e4ca1f5bc56~mv2.png",
-      "alt": "Red and plum installation alcoves with scent displays and floral arrangements at Doha International Book Fair"
+      "asset": "https://static.wixstatic.com/media/2471da_f8cf3d43c19646ebba40956196a46319~mv2.png",
+      "alt": "Arched exhibition niches, scent displays and floral installations at the Doha International Book Fair"
     },
     {
       "page": "post/mimic-immersive-at-the-doha-international-book-fair/index.html",
       "type": "img",
       "asset": "https://static.wixstatic.com/media/2471da_ef683b46364b4d5ca5d2b0abeff050fc~mv2.webp",
       "alt": "People browse a modern exhibition hall with a huge glowing circular bookshelf installation and Arabic signage."
-    },
-    {
-      "page": "post/mimic-immersive-at-the-doha-international-book-fair/index.html",
-      "type": "img",
-      "asset": "https://static.wixstatic.com/media/2471da_f8cf3d43c19646ebba40956196a46319~mv2.png",
-      "alt": "Museum exhibit collage of arched niche displays with Arabic and English labels, floral displays, and a map table."
     },
     {
       "page": "post/projection-mapping-brand-activations-responsive-immersive-spaces/index.html",

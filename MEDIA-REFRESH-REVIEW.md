@@ -1,3 +1,5 @@
+Subsequent layout and media-ownership changes: [HOME-SCENES-REVIEW.md](HOME-SCENES-REVIEW.md). Current counts are in `media-review.json`.
+
 # Media and design review
 
 Scope: Mimic Immersive headless preview only. No other Wix website was changed in this pass.

@@ -4,6 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import Home from '../components/Home.astro';
 import ContentPage from '../components/ContentPage.astro';
 import Services from '../components/Services.astro';
+import Mimicverse from '../components/Mimicverse.astro';
 import Journal from '../components/Journal.astro';
 import Article from '../components/Article.astro';
 import PrivacyPolicy from '../components/PrivacyPolicy.astro';
@@ -11,5 +12,5 @@ export function getStaticPaths(){return [...new Map(pages.map(page=>[page.slug,p
 const {page}=Astro.props;
 ---
 <Layout page={page} active={page.slug.startsWith('post/')||page.slug.startsWith('blog')?'blog':page.slug}>
-  {page.slug===''?<Home />:page.slug.startsWith('post/')?<Article page={page}/>:page.slug.startsWith('blog')?<Journal page={page}/>:page.slug==='services'?<Services page={page}/>:['tech','about','mimicverse'].includes(page.slug)?<ContentPage page={page}/>:page.slug==='privacy-policy'?<PrivacyPolicy />:<section class="legal-page section-pad"><span class="eyebrow">Mimic Immersive</span><h1>{page.slug==='imprint'?'Imprint':'Privacy Policy'}</h1>{page.slug==='imprint'&&<><p>MP Mimic Productions GmbH</p><address>August-Bebel-Str. 26<br />14482 Potsdam, Germany</address><p><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a><br /><a href="tel:+493046605444">+49 (0)30 466 05 444</a></p></>}{page.blocks.map((b:any)=><p>{b.text}</p>)}</section>}
+  {page.slug===''?<Home />:page.slug.startsWith('post/')?<Article page={page}/>:page.slug.startsWith('blog')?<Journal page={page}/>:page.slug==='services'?<Services page={page}/>:page.slug==='mimicverse'?<Mimicverse />:['tech','about'].includes(page.slug)?<ContentPage page={page}/>:page.slug==='privacy-policy'?<PrivacyPolicy />:<section class="legal-page section-pad"><span class="eyebrow">Mimic Immersive</span><h1>{page.slug==='imprint'?'Imprint':'Privacy Policy'}</h1>{page.slug==='imprint'&&<><p>MP Mimic Productions GmbH</p><address>August-Bebel-Str. 26<br />14482 Potsdam, Germany</address><p><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a><br /><a href="tel:+493046605444">+49 (0)30 466 05 444</a></p></>}{page.blocks.map((b:any)=><p>{b.text}</p>)}</section>}
 </Layout>

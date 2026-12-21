@@ -14,7 +14,7 @@ Use this before calling a website ready. A successful generation, build or image
 - [ ] Check original media IDs, URL variants and identical local files. Different crops, filenames or export sizes do not make a repeated image new.
 - [ ] Compare near-duplicate candidates visually. Look at contact sheets and full-size images, including hands, faces, screens and spatial logic.
 - [ ] Match each image to its exact heading and surrounding copy. Check scanning, motion capture, VR, AR, holography and projection mapping separately.
-- [ ] Use real project photographs for project claims. Label generated concepts and code-generated motion studies.
+- [ ] Use real project photographs for project claims. Keep generated concepts and code-generated motion studies identified in alternative text and the source ledger. The owner requested no small visible generation captions.
 - [ ] Keep article covers out of teaser cards and related-story lists when the owner requires no site-wide repetition.
 - [ ] Watch motion clips at the start, middle and end. Check the loop boundary, poster match, unwanted flashes, text and compression.
 - [ ] Videos are muted, inline and lazy-loaded. Reduced motion shows a still; changing the preference pauses playback. Hidden and offscreen videos pause.

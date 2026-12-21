@@ -17,7 +17,6 @@ const labels:Record<string,string>={'XR':'Extended reality','INTERACTIVE AVATARS
  return <section class:list={['service-chapter',{'service-chapter-wide':i===0||i===3||i===4||i===9}]} id={s.id}>
    <div class="service-chapter-heading"><span>{String(i+1).padStart(2,'0')}</span><h2>{labels[s.title]||s.title}</h2></div>
    {img&&<Media image={img} video={video} alt={img.alt||`${s.title} concept illustration`} />}
-   {/concept/i.test(img?.alt||'')&&<p class="article-cover-note">Concept illustration</p>}
    <div class="service-chapter-description"><div>{s.paragraphs.map(text=><p>{text}</p>)}</div><a class="text-link" href={route('#contact')}>Discuss this experience</a></div>
  </section>
 })}</div>

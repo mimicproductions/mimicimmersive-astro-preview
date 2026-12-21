@@ -1,0 +1,9 @@
+---
+import {brands} from '../data/brands';
+import {route} from '../data/site';
+const {compact=false}=Astro.props;
+---
+<section class:list={['brand-directory','section-pad',{'brand-directory-compact':compact}]} id="mimicverse-brands">
+ <header class="brand-directory-heading"><div><span class="eyebrow">The Mimicverse / {String(brands.length).padStart(2,'0')} brands</span><h2>One creative universe.<br/>Many ways to experience it.</h2></div><p>Character artists, AI specialists and immersive teams. Explore the connected Mimic brands.</p>{compact&&<a href={route('mimicverse')} class="text-link">Inside the Mimicverse <span aria-hidden="true">↗</span></a>}</header>
+ <div class="brand-directory-list">{brands.map((brand,i)=>{const Tag=brand.url?'a':'div';return <Tag class="brand-entry" href={brand.name==='Mimic Immersive'?route():brand.url} target={brand.url&&brand.name!=='Mimic Immersive'?'_blank':undefined} rel={brand.url&&brand.name!=='Mimic Immersive'?'noopener noreferrer':undefined}><span class="brand-number">{String(i+1).padStart(2,'0')}</span><div><h3>{brand.name}</h3><p>{compact?brand.field:brand.description}</p></div>{brand.url&&<span class="brand-arrow" aria-hidden="true">↗</span>}</Tag>})}</div>
+</section>

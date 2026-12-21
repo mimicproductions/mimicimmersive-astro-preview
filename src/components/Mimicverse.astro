@@ -1,0 +1,9 @@
+---
+import {originalConcepts} from '../data/site';
+import Media from './Media.astro';
+import BrandDirectory from './BrandDirectory.astro';
+import Contact from './Contact.astro';
+---
+<section class="verse-hero"><Media image={originalConcepts['network-hero']} alt={originalConcepts['network-hero'].alt} eager/><div class="verse-hero-copy"><span class="eyebrow">The Mimicverse</span><h1>Connected by imagination.</h1><p>Explore the studios and specialist brands bringing digital characters, intelligent interaction and immersive worlds to life.</p><a href="#mimicverse-brands" class="text-link">Explore all brands <span aria-hidden="true">↓</span></a></div></section>
+<BrandDirectory />
+<Contact />
