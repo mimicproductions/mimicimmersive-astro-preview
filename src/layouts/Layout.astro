@@ -29,15 +29,16 @@ const robots=page&&isProduction?'index, follow':'noindex, nofollow';
     <header class="site-header">
       <a class="logo" href={route()} aria-label="Mimic Immersive home"><img src={logo} alt="Mimic Immersive" width="177" height="46" /></a>
       <nav aria-label="Main navigation" id="site-nav">
-        {[['Services','services'],['Tech','tech'],['Mimicverse','mimicverse'],['About','about'],['Journal','blog']].map(([label,path]) => <a class:list={{active:active === path}} aria-current={active === path ? 'page' : undefined} href={route(path)}>{label}</a>)}
+        {[['Services','services'],['Tech','tech'],['Mimicverse','mimicverse'],['About','about'],['Blog','blog']].map(([label,path]) => <a class:list={{active:active === path}} aria-current={active === path ? 'page' : undefined} href={route(path)}>{label}</a>)}
       </nav>
       <a class="header-contact" href={route('#contact')}>Start a project </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer">
-      <div class="footer-top"><a class="footer-logo" href={route()}><img src={logo} width="220" height="57" alt="Mimic Immersive" loading="lazy" /></a><p>Mimic Immersive creates interactive XR experiences using AI avatars, VR, AR, and MR to transform art, entertainment, and storytelling into unforgettable, immersive journeys.</p><div><span class="eyebrow">Find us</span><address>August-Bebel-Str. 26<br />14482 Potsdam, Germany</address><a href="tel:+493046605444">+49 (0)30 466 05 444</a></div></div>
-      <div class="footer-links"><a href={route('services')}>Services</a><a href={route('tech')}>Tech</a><a href={route('mimicverse')}>Mimicverse</a><a href={route('about')}>About</a><a href={route('blog')}>Journal</a><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a></div>
+      <div class="footer-invitation"><h2>Have an immersive<br />project in mind?</h2><a class="button light" href={route('#contact')}>Start a project</a></div>
+      <div class="footer-top"><a class="footer-logo" href={route()}><img src={logo} width="220" height="57" alt="Mimic Immersive" loading="lazy" /></a><p>Interactive installations, digital characters and spatial experiences, created by Mimic Productions.</p><div><address>August-Bebel-Str. 26<br />14482 Potsdam, Germany</address><a href="tel:+493046605444">+49 (0)30 466 05 444</a></div></div>
+      <div class="footer-links"><a href={route('services')}>Services</a><a href={route('tech')}>Tech</a><a href={route('mimicverse')}>Mimicverse</a><a href={route('about')}>About</a><a href={route('blog')}>Blog</a><a href="mailto:info@mimicimmersive.com">info@mimicimmersive.com</a></div>
       <div class="footer-bottom"><span>© 2026 Mimic Immersive by <a href="https://www.mimicproductions.com/" target="_blank" rel="noopener noreferrer">Mimic Productions</a></span><div><a href={route('imprint')}>Imprint</a><a href={route('privacy-policy')}>Privacy Policy</a><a href="https://www.instagram.com/mimic_immersive/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/mimicimmersive/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><a href="#main">Back to top</a></div>
     </footer>
     <script>

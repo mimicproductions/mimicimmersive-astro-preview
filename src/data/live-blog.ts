@@ -59,6 +59,6 @@ export async function liveJournal(slug:string){
  if(categorySlug&&!category)return null;
  const posts=(await livePosts()).map(presentationPost);
  const reviewed=pages.find(p=>p.slug===slug);
- const page=productionMetadata(reviewed||{...pageMetadata(slug,`${category?.label||'Immersive Technology'} Articles | Mimic Immersive`,category?.description||'Insights on immersive art, XR and interactive experiences.'),blocks:[{tag:'h1',text:category?.label||'The immersive journal.'}]});
+ const page=productionMetadata(reviewed||{...pageMetadata(slug,`${category?.label||'Immersive Technology'} Articles | Mimic Immersive`,category?.description||'Insights on immersive art, XR and interactive experiences.'),blocks:[{tag:'h1',text:category?.label||'The immersive blog.'}]});
  return {page,posts,categories,categoryId:category?.id||null};
 }
