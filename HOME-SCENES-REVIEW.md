@@ -8,13 +8,13 @@ The actual Doha red/plum installation photograph is on the homepage again. Its a
 
 Removed small visible generation captions from the homepage, page heroes, Services and article covers as requested. Descriptive alternative text and source records still identify concept illustrations and code-generated motion.
 
-The homepage and Mimicverse page share one 25-brand directory, replacing the previous six-brand page. Brand names and destinations were checked against:
+The homepage and Mimicverse page share one 27-brand directory, replacing the previous six-brand page. Brand names and destinations were checked against:
 
 - https://www.mimicproductions.com/mimicverse
 - https://www.mimicminds.com/mimicverse
 - The owner’s connected Wix site inventory, excluding duplicate migrations, backups and unrelated sites.
 
-All 25 names are visible. There are 24 links, including Mimic Immersive’s local preview link. Mimic Business’s custom domain currently returns a Wix connection error; its verified working public Wix address is used. Mimic NFT is included without a link because both its www and bare domains return the same connection error. Other checked custom-domain destinations returned HTTP 200.
+All 27 names are visible. There are 26 links, including Mimic Immersive’s local preview link. Mimic Business’s custom domain currently returns a Wix connection error; its verified working public Wix address is used. Mimic NFT is included without a link because both its www and bare domains return the same connection error. Other checked custom-domain destinations returned HTTP 200. Mimic Robotic and Mimic Science were also found in the owner inventory; their public Wix sites returned HTTP 200 and are included.
 
 Validation: build, SEO/content and media checks passed; 44 route checks passed; 132 phone/tablet/desktop heading checks found no overflow or clipped headings; internal links and fragments resolve across 45 HTML files. Inspected complete homepage, Mimicverse, Services and Doha layouts at desktop and phone sizes. All four new motion studies still advance during playback and pause for reduced motion.
 

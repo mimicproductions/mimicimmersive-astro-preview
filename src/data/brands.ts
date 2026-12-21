@@ -25,5 +25,7 @@ export const brands = [
  {name:'Mimic Software',url:'https://www.mimicsoftware.com/',field:'AI & software development',description:'AI-powered software, intelligent platforms and digital systems.'},
  {name:'Mimic AI Labs',url:'https://www.mimicailabs.com/',field:'Creative AI research',description:'Experiments in generative AI, intelligent characters and creative workflows.'},
  {name:'Mimic Androids',url:'https://www.mimicandroids.com/',field:'Embodied AI & humanoid interfaces',description:'Expressive characters for physical robots, kiosks and public spaces.'},
+ {name:'Mimic Robotic',url:'https://info911052.wixstudio.com/website-7',field:'Humanoid robotics',description:'AI humanoid robots and expressive robotic interfaces.'},
+ {name:'Mimic Science',url:'https://info911052.wixstudio.com/mimicscience',field:'Research & immersive learning',description:'Virtual experiences for scientific research and learning.'},
  {name:'Mimic NFT',url:null,field:'Digital collectibles',description:'Collectible characters, digital assets and character-led worlds.'}
 ];

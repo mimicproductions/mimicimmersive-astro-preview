@@ -28,4 +28,4 @@ No live Digital Fashion edits were saved or published. The live Mimic Immersive 
 
 Latest media/design evidence: [MEDIA-REFRESH-REVIEW.md](MEDIA-REFRESH-REVIEW.md). Reusable release checklist: [WEBSITE-QUALITY-CHECKLIST.md](WEBSITE-QUALITY-CHECKLIST.md).
 
-Homepage follow-up: Doha photo restored with unique media ownership, hero reworked, background scenes and tighter copy spacing added, small generation captions removed at the owner’s request, and all 25 verified Mimic brands listed. See [HOME-SCENES-REVIEW.md](HOME-SCENES-REVIEW.md).
+Homepage follow-up: Doha photo restored with unique media ownership, hero reworked, background scenes and tighter copy spacing added, small generation captions removed at the owner’s request, and all 27 verified Mimic brands listed. See [HOME-SCENES-REVIEW.md](HOME-SCENES-REVIEW.md).
